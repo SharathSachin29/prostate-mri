@@ -1,0 +1,245 @@
+{
+  "case_id": "prostate158_test_001",
+  "gt_unique_labels": [
+    0,
+    1,
+    2
+  ],
+  "gt_whole_gland_definition": "gt_raw > 0 (union of prostate anatomical zone labels)",
+  "gt_voxels": 102164,
+  "gt_volume_ml": 70.71,
+  "canonical_shape": [
+    232,
+    232,
+    23
+  ],
+  "canonical_zooms_mm": [
+    0.4688,
+    0.4688,
+    3.15
+  ],
+  "locator_metrics": {
+    "gt_prostate_slices": 17,
+    "pred_detected_slices": 12,
+    "tp_slices": 12,
+    "fp_slices": 0,
+    "fn_slices": 5,
+    "slice_recall": 0.7059,
+    "slice_precision": 1.0,
+    "mean_box_iou_on_tp": 0.5677,
+    "mean_slice_fg_coverage_on_tp": 0.7899,
+    "volume_fg_coverage_in_boxes": 0.7186
+  },
+  "model_metrics": {
+    "B0_medsam_zeroshot": {
+      "dice": 0.6631,
+      "iou": 0.496,
+      "hd95_mm": 10.238,
+      "precision": 0.7551,
+      "recall": 0.5911,
+      "tp_vox": 60390,
+      "fp_vox": 19588,
+      "fn_vox": 41774,
+      "pred_vox": 79978,
+      "gt_vox": 102164
+    },
+    "B1_adapter_no_tta": {
+      "dice": 0.6735,
+      "iou": 0.5078,
+      "hd95_mm": 10.346,
+      "precision": 0.735,
+      "recall": 0.6215,
+      "tp_vox": 63499,
+      "fp_vox": 22894,
+      "fn_vox": 38665,
+      "pred_vox": 86393,
+      "gt_vox": 102164
+    },
+    "B4_adapter_tta": {
+      "dice": 0.6668,
+      "iou": 0.5002,
+      "hd95_mm": 10.619,
+      "precision": 0.7348,
+      "recall": 0.6104,
+      "tp_vox": 62358,
+      "fp_vox": 22511,
+      "fn_vox": 39806,
+      "pred_vox": 84869,
+      "gt_vox": 102164
+    },
+    "B8_safe_medsam": {
+      "dice": 0.6679,
+      "iou": 0.5014,
+      "hd95_mm": 10.54,
+      "precision": 0.7328,
+      "recall": 0.6136,
+      "tp_vox": 62683,
+      "fp_vox": 22858,
+      "fn_vox": 39481,
+      "pred_vox": 85541,
+      "gt_vox": 102164
+    },
+    "nnUNet_2d_fold0": {
+      "dice": 0.5999,
+      "iou": 0.4285,
+      "hd95_mm": 10.611,
+      "precision": 0.9639,
+      "recall": 0.4354,
+      "tp_vox": 44486,
+      "fp_vox": 1664,
+      "fn_vox": 57678,
+      "pred_vox": 46150,
+      "gt_vox": 102164
+    }
+  },
+  "adaptation_gains": {
+    "B1_minus_B0_dice": 0.0104,
+    "B4_minus_B1_dice": -0.0067,
+    "B8_minus_B1_dice": -0.0056,
+    "B8_minus_B4_dice": 0.0011,
+    "B8_minus_nnUNet_dice": 0.068
+  },
+  "timings_sec": {
+    "locator_sec": 2.5764,
+    "embed_sec": 188.4237,
+    "B0_decode_sec": 1.0724,
+    "B1_decode_sec": 0.9315,
+    "B4_tta_sec": 23.9656,
+    "B8_gate_sec": 0.0307,
+    "nnunet_2d_fold0_sec": 24.7257,
+    "B0_total_end_to_end_sec": 192.0725,
+    "B1_total_end_to_end_sec": 191.9316,
+    "B4_total_end_to_end_sec": 214.9656,
+    "B8_total_end_to_end_sec": 214.9963,
+    "nnUNet_2d_fold0_total_sec": 24.7257
+  },
+  "peak_medsam_vram_mb": 0.0,
+  "safety_summary": {
+    "total_adapted_slices": 12,
+    "accepted": 9,
+    "rolled_back": 3,
+    "rejected": 0
+  },
+  "per_slice_tta_eval": [
+    {
+      "slice": 5,
+      "status": "accepted",
+      "risk_score": -0.35745629763841685,
+      "b1_dice": 0.3961,
+      "b4_dice": 0.4165,
+      "b8_dice": 0.4165,
+      "tta_delta_dice": 0.0204,
+      "safe_delta_dice": 0.0204
+    },
+    {
+      "slice": 6,
+      "status": "accepted",
+      "risk_score": 0.1406505793135292,
+      "b1_dice": 0.4191,
+      "b4_dice": 0.3745,
+      "b8_dice": 0.3745,
+      "tta_delta_dice": -0.0445,
+      "safe_delta_dice": -0.0445
+    },
+    {
+      "slice": 7,
+      "status": "accepted",
+      "risk_score": -0.8135964848336409,
+      "b1_dice": 0.6652,
+      "b4_dice": 0.6552,
+      "b8_dice": 0.6552,
+      "tta_delta_dice": -0.0099,
+      "safe_delta_dice": -0.0099
+    },
+    {
+      "slice": 8,
+      "status": "accepted",
+      "risk_score": -2.277148063589169,
+      "b1_dice": 0.4915,
+      "b4_dice": 0.4886,
+      "b8_dice": 0.4886,
+      "tta_delta_dice": -0.0029,
+      "safe_delta_dice": -0.0029
+    },
+    {
+      "slice": 9,
+      "status": "accepted",
+      "risk_score": 0.5688998619840724,
+      "b1_dice": 0.6679,
+      "b4_dice": 0.6596,
+      "b8_dice": 0.6596,
+      "tta_delta_dice": -0.0083,
+      "safe_delta_dice": -0.0083
+    },
+    {
+      "slice": 10,
+      "status": "accepted",
+      "risk_score": 0.7759854435123423,
+      "b1_dice": 0.7655,
+      "b4_dice": 0.7239,
+      "b8_dice": 0.7239,
+      "tta_delta_dice": -0.0416,
+      "safe_delta_dice": -0.0416
+    },
+    {
+      "slice": 11,
+      "status": "accepted",
+      "risk_score": -0.1610126197113602,
+      "b1_dice": 0.9511,
+      "b4_dice": 0.9495,
+      "b8_dice": 0.9495,
+      "tta_delta_dice": -0.0016,
+      "safe_delta_dice": -0.0016
+    },
+    {
+      "slice": 12,
+      "status": "rolled_back",
+      "risk_score": 1.6324445664173417,
+      "b1_dice": 0.8591,
+      "b4_dice": 0.8405,
+      "b8_dice": 0.8591,
+      "tta_delta_dice": -0.0186,
+      "safe_delta_dice": 0.0
+    },
+    {
+      "slice": 13,
+      "status": "accepted",
+      "risk_score": -0.29439724718154253,
+      "b1_dice": 0.9423,
+      "b4_dice": 0.9493,
+      "b8_dice": 0.9493,
+      "tta_delta_dice": 0.007,
+      "safe_delta_dice": 0.007
+    },
+    {
+      "slice": 14,
+      "status": "rolled_back",
+      "risk_score": 1.5168913117321337,
+      "b1_dice": 0.8361,
+      "b4_dice": 0.8497,
+      "b8_dice": 0.8361,
+      "tta_delta_dice": 0.0136,
+      "safe_delta_dice": 0.0
+    },
+    {
+      "slice": 15,
+      "status": "accepted",
+      "risk_score": 0.770477603174302,
+      "b1_dice": 0.5025,
+      "b4_dice": 0.4972,
+      "b8_dice": 0.4972,
+      "tta_delta_dice": -0.0052,
+      "safe_delta_dice": -0.0052
+    },
+    {
+      "slice": 16,
+      "status": "rolled_back",
+      "risk_score": 1.7062549008225716,
+      "b1_dice": 0.6255,
+      "b4_dice": 0.6252,
+      "b8_dice": 0.6255,
+      "tta_delta_dice": -0.0003,
+      "safe_delta_dice": 0.0
+    }
+  ]
+}

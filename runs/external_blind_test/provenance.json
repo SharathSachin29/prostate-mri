@@ -1,0 +1,53 @@
+{
+  "source_dataset": "Prostate158 (test set)",
+  "institution": "Charite - Universitatsmedizin Berlin, Germany",
+  "zenodo_doi": "10.5281/zenodo.6592345",
+  "zenodo_url": "https://zenodo.org/records/6592345",
+  "selection_rule": "First case in alphabetical order (zero cherry-picking)",
+  "zip_entry_image": "prostate158_test/test/001/t2.nii.gz",
+  "zip_entry_mask": "prostate158_test/test/001/t2_anatomy_reader1.nii.gz",
+  "secondary_reader_present": true,
+  "case_id": "prostate158_test_001",
+  "local_image_path": "/mnt/c/Users/SHARATH SACHIN S/Downloads/SAFE-MedSAM-V3-Corrected/SAFE-MedSAM/runs/external_blind_test/raw/prostate158_test_001_t2.nii.gz",
+  "local_mask_path": "/mnt/c/Users/SHARATH SACHIN S/Downloads/SAFE-MedSAM-V3-Corrected/SAFE-MedSAM/runs/external_blind_test/raw/prostate158_test_001_anatomy_mask.nii.gz",
+  "image_bytes": 2052085,
+  "mask_bytes": 8573,
+  "image_sha256": "3317b7199af0a22aafd02be6e0cf0c2459974d030d8bcb1b513979820374d1fc",
+  "mask_sha256": "25e5348eab40067f361576103135aad64a2c6a46124145e36aadb1f2558bd7c6",
+  "image_orig_shape": [
+    232,
+    232,
+    23
+  ],
+  "image_canonical_shape": [
+    232,
+    232,
+    23
+  ],
+  "image_orig_axcodes": [
+    "L",
+    "P",
+    "S"
+  ],
+  "image_canonical_zooms_mm": [
+    0.46875,
+    0.46875,
+    3.1500000953674316
+  ],
+  "image_dtype": "float32",
+  "image_finite": true,
+  "image_min_max": [
+    0.0,
+    1148.0
+  ],
+  "training_sites_excluded": [
+    ""
+  ],
+  "training_patient_count_checked": 116,
+  "processed_images_sha256_checked": 116,
+  "raw_saml_images_sha256_checked": 116,
+  "id_collision_with_training": false,
+  "sha256_collision_with_training": false,
+  "genuinely_unseen_verified": true,
+  "note": "Prostate158 comes from Charite Berlin (Siemens Skyra/Vida 3T), completely disjoint from SAML sites (HK, BIDMC, BMC, I2CVB, RUNMC, UCL from PROMISE12/NCI-ISBI/I2CVB). Ground truth mask was NOT inspected during selection or download."
+}

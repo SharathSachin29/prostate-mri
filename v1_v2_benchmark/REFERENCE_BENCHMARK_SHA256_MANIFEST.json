@@ -1,0 +1,1580 @@
+{
+  "benchmark_name": "SAFE-MedSAM V1/V2 Prostate MRI Official Reference Benchmark",
+  "frozen_at_utc": "2026-12-23T16:58:40.805058+00:00",
+  "status": "FROZEN_READ_ONLY_REFERENCE_FOR_V3",
+  "hk_status": "PRESERVED_SEPARATELY_AS_EXPLORATORY",
+  "total_hashed_files": 257,
+  "total_bytes": 449868798,
+  "category_counts": {
+    "affine_diagnosis_and_overlays": 41,
+    "aggregate_result": 5,
+    "calibration_config": 6,
+    "checkpoint_or_training_log": 43,
+    "external_frozen_backbone": 1,
+    "figure": 8,
+    "hk_exploratory_result": 22,
+    "hk_preserved_backup": 49,
+    "outer_fold_result": 20,
+    "report_or_documentation": 23,
+    "source_val_calibration_artifact": 2,
+    "split_manifest": 37
+  },
+  "reproducibility_verification": {
+    "outer_folds_verified": [
+      "BIDMC: n_patients=12 OK",
+      "BMC: n_patients=30 OK",
+      "I2CVB: n_patients=19 OK",
+      "RUNMC: n_patients=30 OK",
+      "UCL: n_patients=13 OK"
+    ],
+    "max_per_site_dice_diff": 0.0,
+    "max_per_site_iou_diff": 0.0,
+    "aggregate_macro_pw_max_err": 0.0,
+    "hk_exploratory_v1_v2_verified": true,
+    "status": "PASS_EXACT_MATCH"
+  },
+  "artifacts": [
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "ecf1453d2998ee37f5cdc4f4c36490d3937b449fd127d86899c83966d462442a"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/adapter_last.pth",
+      "size_bytes": 856201,
+      "sha256": "17a547df0e4d3d1f17d7f633a6deff14f8a4e0bfb0d724b4f7f06f511bacd219"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_BIDMC.pth",
+      "size_bytes": 1966499,
+      "sha256": "7d984f20987cd18171315c53d2367f77664c4bc30c79deee8dd1be387ff76ba8"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_BMC.pth",
+      "size_bytes": 1966303,
+      "sha256": "34ca9fc1e16c8d48cec48a03308ec9147e8e2cce091aa5cfd23656f38c595efb"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_HK.pth",
+      "size_bytes": 1966205,
+      "sha256": "e852cb8f8875ad29b5ff7001a0640138146a2586d230056b8d5ba35acdc48455"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_I2CVB.pth",
+      "size_bytes": 1966499,
+      "sha256": "65bc4bd301c4f8319ee61b00a0700eba6eebbaa4c323abb64ebe5bef140adc50"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_RUNMC.pth",
+      "size_bytes": 1966499,
+      "sha256": "7a0ad8842d8373e15c95df3d96a09fe2c808ba0c072fad66937806c314058230"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/box_locator_UCL.pth",
+      "size_bytes": 1966303,
+      "sha256": "0d6de857f75a12696d12155f2fc055a6dbdb595e8f3d30d176faeed373188c63"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BIDMC/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "ce30ed8f3276e21899e23a39adc2af71b8ce58acb91492f227d9bbe2eb212643"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BIDMC/adapter_last.pth",
+      "size_bytes": 856201,
+      "sha256": "dc5e830c32035e26ac8a9257d3de257b66591256e9b66599da10532f85583c77"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BIDMC/training_done.json",
+      "size_bytes": 328,
+      "sha256": "ab0e2268d37a284e58191976fb5c32c9b1df4c934c4249b60656a91fd8007a58"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BIDMC/training_history.csv",
+      "size_bytes": 859,
+      "sha256": "f001ae455e6573946269af2371a8fb13ee35b0765d57fc731e4ad3d943b70387"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BIDMC/training_history.json",
+      "size_bytes": 3273,
+      "sha256": "7b346a4e0663b9373ac56b9a0d9cb818fb44aaef18de8d08288791104f585382"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BMC/adapter_best.pth",
+      "size_bytes": 855305,
+      "sha256": "4d5d05436aa756d5888052fd17868781efc3fa1fedecb0e739266c6c63f1ac49"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BMC/adapter_last.pth",
+      "size_bytes": 855945,
+      "sha256": "3b41a986ec97582d570b386444c1194c50698e58f09ceb54ccffe0e421d93624"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BMC/training_done.json",
+      "size_bytes": 323,
+      "sha256": "fcac76d5f11799ad4f68cd2e883b491345226823fad41dd26e5a47614741d3f6"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BMC/training_history.csv",
+      "size_bytes": 709,
+      "sha256": "03878f8205e96077d57914c0fc95623bb2766a5347fdab361d49d7b4470960df"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_BMC/training_history.json",
+      "size_bytes": 2719,
+      "sha256": "8eb720ef4b2e4781972194803efd691204f8ba2505f6fa88a4031644d0c79cd2"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "ecf1453d2998ee37f5cdc4f4c36490d3937b449fd127d86899c83966d462442a"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK/adapter_last.pth",
+      "size_bytes": 856201,
+      "sha256": "17a547df0e4d3d1f17d7f633a6deff14f8a4e0bfb0d724b4f7f06f511bacd219"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK/training_history.csv",
+      "size_bytes": 705,
+      "sha256": "8715c97e5acc212ee5eff79189fb1e585e9e2a7d8762d71c747824be218c1de3"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK/training_history.json",
+      "size_bytes": 2715,
+      "sha256": "fc175e5a19bff8900d6340c30700bf8210efc227b48195b9a868d58140b6f46a"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK_sanity/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "f6804f528e706fb66f1ab763b6c6c7a81d24b177a47831e02c4f9d3d7916577b"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK_sanity/adapter_last.pth",
+      "size_bytes": 855561,
+      "sha256": "b72c6af4fb3f1fc1ec069d23c324453686dcbae32a0acce8716e19c8769e4ce6"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK_sanity/training_history.csv",
+      "size_bytes": 504,
+      "sha256": "d73bdf34391a991b3e7efe349c17c018053bfd717d6baf3c1db55b31bef612ce"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_HK_sanity/training_history.json",
+      "size_bytes": 1906,
+      "sha256": "fe5e0f083c6a2aa384c9b74c6f0fbf23589e89f999b840c4a872ebfe5e58a6a5"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_I2CVB/adapter_best.pth",
+      "size_bytes": 855305,
+      "sha256": "50263a3ad757dbea97b27c2012c6d8ef5664be5d83c33ef24eaaa1d593f56e7b"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_I2CVB/adapter_last.pth",
+      "size_bytes": 855945,
+      "sha256": "565f3561a6477bf9f3fdd7c80830cfb84b695399317f93aa4ae7a5d855725504"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_I2CVB/training_done.json",
+      "size_bytes": 327,
+      "sha256": "8bdb99bff7aca81f0b0dfb0c8aeaba9393f5f25b085a4f6d07bf1b15a2718b0b"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_I2CVB/training_history.csv",
+      "size_bytes": 719,
+      "sha256": "bccb50be5ccd0911220da1de7fd21c4193eb2c86605bcf4976ba384e9f20e38d"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_I2CVB/training_history.json",
+      "size_bytes": 2729,
+      "sha256": "320cdd3f1637cc28fdb1edeffe8a956296601368a3993f37b89b522e341fe0e8"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_RUNMC/adapter_best.pth",
+      "size_bytes": 856073,
+      "sha256": "1bf883fdf2099d805da90ce8ed4ed96dd12e688ae81005585eb21a5a0342160e"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_RUNMC/adapter_last.pth",
+      "size_bytes": 856713,
+      "sha256": "0991950b6ef7a4b3dac7726471705f5d5ebbeef1e81bba4fc781c421a332ff96"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_RUNMC/training_done.json",
+      "size_bytes": 328,
+      "sha256": "48336bbfac51691e7d6f7d81f13caa381d1b57a0606fd5f60a06876d626f1215"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_RUNMC/training_history.csv",
+      "size_bytes": 931,
+      "sha256": "4d4b5d2111e3bc0f1d33d3761e990cb8d36cd43d770b3612a5de58c76cff07bc"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_RUNMC/training_history.json",
+      "size_bytes": 3547,
+      "sha256": "c4ca095425444a4c33b5ec5ed8c84957710724137ea3d0279ae796cf05f21b7c"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_UCL/adapter_best.pth",
+      "size_bytes": 855817,
+      "sha256": "8719dabe7a779354aa8f3af5b6f39e59015efe93aaea5341f2fd8c6450a1370e"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_UCL/adapter_last.pth",
+      "size_bytes": 856457,
+      "sha256": "470c331127a9cd36d86a087d3b9d5271f866a97fc9aa1c07a9a6d3a727bab92d"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_UCL/training_done.json",
+      "size_bytes": 324,
+      "sha256": "ad2805a77dcff96425f85176d6362d9fbde9b1a8c9d509268922c94874e3bf1f"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_UCL/training_history.csv",
+      "size_bytes": 851,
+      "sha256": "92ea4420891f3cae00457430cdbe5a383e5662b2bef25db6b443211505d8026f"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/prostate_UCL/training_history.json",
+      "size_bytes": 3265,
+      "sha256": "b32a00b96facd809f3ed8a5d4c614392aef6a13fa23342e8811bae04c848d259"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/training_history.csv",
+      "size_bytes": 705,
+      "sha256": "8715c97e5acc212ee5eff79189fb1e585e9e2a7d8762d71c747824be218c1de3"
+    },
+    {
+      "category": "checkpoint_or_training_log",
+      "relative_path": "checkpoints/training_history.json",
+      "size_bytes": 2715,
+      "sha256": "fc175e5a19bff8900d6340c30700bf8210efc227b48195b9a868d58140b6f46a"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_BIDMC.json",
+      "size_bytes": 5990,
+      "sha256": "eed75703b3834acee2a1e5568bf11b99ba9c404793c8136f31fc2c1fc6e29881"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_BMC.json",
+      "size_bytes": 5852,
+      "sha256": "d311947abc832ed43517f61b127171a770acce5bb4b8745d21b3e1fd9c09f34b"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_HK.json",
+      "size_bytes": 10686,
+      "sha256": "2414ff26258ce0061d89aef552e01b8b20e87292f1d34da2ea5d5cde2e9b5eca"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_I2CVB.json",
+      "size_bytes": 5909,
+      "sha256": "670e683827362de67542244b47c3e82f0f91f97235aa0d1650c63181a9b590c0"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_RUNMC.json",
+      "size_bytes": 5826,
+      "sha256": "04644a3766220e981c944734a8e8d015f7918be8b75e9be9504745073fa22cfe"
+    },
+    {
+      "category": "calibration_config",
+      "relative_path": "configs/calibration_v2_UCL.json",
+      "size_bytes": 6010,
+      "sha256": "39e1d9134ac1bb6e1a24927bef3133fc14b1fe2b88bade9259ae43df82ba6663"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/all_116_volumes.csv",
+      "size_bytes": 29742,
+      "sha256": "1ac5842638be6f5edfc41e8b6d1810bc59ef0ca993d3a662731e1f61d6195092"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/source_train_slices.csv",
+      "size_bytes": 570578,
+      "sha256": "7467d264924f8d2d97d8e4d5357d4cab0e512504c07a4f92cb8abf3add11d2de"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/source_train_volumes.csv",
+      "size_bytes": 22785,
+      "sha256": "50072568337d0b6b85c694d8924965e2f087260380c82a75f60846566ff2dfe7"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/source_val_slices.csv",
+      "size_bytes": 95728,
+      "sha256": "9a0c46fe36db34956ca529f66f9da0d3d940fb4dda1106230546cdabc17e7e56"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/source_val_volumes.csv",
+      "size_bytes": 3901,
+      "sha256": "527d08cc83c8435f1fc2482d35d4014a29852743732e245c0ee4bbc20b948615"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/target_test_slices.csv",
+      "size_bytes": 215050,
+      "sha256": "c43215b6f2ca94d2e3a53a245b40cc778f508afef41d2b6201c2baabd64f51c4"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BIDMC/target_test_volumes.csv",
+      "size_bytes": 3208,
+      "sha256": "66b39abacd7a1aaf829e5962b9f88e5376cef5506c9da24bb1a1a49d5432639f"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/source_train_slices.csv",
+      "size_bytes": 520370,
+      "sha256": "3ac50d42ffa510e08efe2be7731c8f2a9f0fdd4907e072e58881b00881d14f51"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/source_train_volumes.csv",
+      "size_bytes": 18869,
+      "sha256": "5ef3cb05177c97a8cbbbc5adcaeaf9d52fe14e2a2e475446920380128635a760"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/source_val_slices.csv",
+      "size_bytes": 98689,
+      "sha256": "370471b2ee71d5729a1ed16414ebc749bb95b5919bba85af8a3aa2896fc2e411"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/source_val_volumes.csv",
+      "size_bytes": 3419,
+      "sha256": "22578264269e3708c0bdcde2090e38cfef2e63d7719cd7207d1b87ae4575029b"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/target_test_slices.csv",
+      "size_bytes": 388219,
+      "sha256": "dbf35241d8fa130a878df028acb6275de2c5cbae67fc497c2211d762fabf0cc6"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_BMC/target_test_volumes.csv",
+      "size_bytes": 7606,
+      "sha256": "74e1c31a9908deb1271b3940a520d4dbd45c0f6c57084e6e4e44029c0521df1f"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/source_train_slices.csv",
+      "size_bytes": 600330,
+      "sha256": "630341f124e9183266023157b0ff74e60cd7832a24f1350f79b2d69b8d6ff374"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/source_train_volumes.csv",
+      "size_bytes": 22935,
+      "sha256": "0ff0a01838a02b7bed198c1c273e1b145fbb570496eed966f962e5514e9b1336"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/source_val_slices.csv",
+      "size_bytes": 112768,
+      "sha256": "4113deb5082b321ed58b1801482eadf1cab693ab25be25cebe23edd21bd5524c"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/source_val_volumes.csv",
+      "size_bytes": 3931,
+      "sha256": "7005e292e83c441b3e003c473e5122590f4f070372873c5b381d45b7821e2016"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/target_test_slices.csv",
+      "size_bytes": 113251,
+      "sha256": "1433725e2752be7344a433a207f0ddcc39a98ea841663266d9e7ed96cd7a0583"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_HK/target_test_volumes.csv",
+      "size_bytes": 3028,
+      "sha256": "79fccc444c1c01437ff66882a87e4a34105a1c3f0a8353c7b3e1fc15887eb3f8"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/source_train_slices.csv",
+      "size_bytes": 498035,
+      "sha256": "e0510303ad68fc8edbf9a39272ba92fb445941e085bba2deabda7c76613366f6"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/source_train_volumes.csv",
+      "size_bytes": 21219,
+      "sha256": "335abb7aa39f3b55b7c9315555c79d0e535bb8e0d185eb894e8b30f88416f32a"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/source_val_slices.csv",
+      "size_bytes": 80316,
+      "sha256": "31478da198bd2a370dc163c4bc0d8caa3ff730265d7daf832d06a8cdb54b8acc"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/source_val_volumes.csv",
+      "size_bytes": 3640,
+      "sha256": "f4b20a52c74f16a8d00f854a32d643b3d34728bef4c3d6c27f18886611fa90c8"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/target_test_slices.csv",
+      "size_bytes": 504039,
+      "sha256": "1b9c9ec50f334e161da4bcf5294a44f9017b83ea933f10297a734c437b273838"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_I2CVB/target_test_volumes.csv",
+      "size_bytes": 5035,
+      "sha256": "9682bd71429e21bf64ecd4ad9e231f9d78d2ca76c5487f0dad7861ef6ce423c5"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/source_train_slices.csv",
+      "size_bytes": 506786,
+      "sha256": "c98f8b44678db011948fc321ea958feaa974d9858595cc7b5d9acd2c7189603f"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/source_train_volumes.csv",
+      "size_bytes": 18609,
+      "sha256": "985926670361e19e9602f41d06a3a50fd3a4943179a398019b1d29634c7584c9"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/source_val_slices.csv",
+      "size_bytes": 92822,
+      "sha256": "c9023d8951ad3eb93ac7d294319028518c9f95a4c51ee72a881e024d4fe1a88c"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/source_val_volumes.csv",
+      "size_bytes": 3379,
+      "sha256": "b1cf8590c5a7d900f4c562061e9e064bd72590f88a3350605989b0afa1228a83"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/target_test_slices.csv",
+      "size_bytes": 240759,
+      "sha256": "8c1c0541bed9e6ff67008cb188e4d6269aec3ce7a079db29f9aa84991c3d464b"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_RUNMC/target_test_volumes.csv",
+      "size_bytes": 7906,
+      "sha256": "4adc78b8b9f558293a4c285fe5b50b9d922e9ee0b9d2efa9c1eca299380abc51"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/source_train_slices.csv",
+      "size_bytes": 601347,
+      "sha256": "c0f34dc8f66faa74119deec9dbeacd73b84b189513b681b63fa5c9790390624c"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/source_train_volumes.csv",
+      "size_bytes": 22634,
+      "sha256": "74ba1ab391eaedfe3eaf6d6587ed870120a78244e049a74ae0cfa054eaaa4dd7"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/source_val_slices.csv",
+      "size_bytes": 103835,
+      "sha256": "0d9bb39f576740d2255575e2734e78a0867455f8156e44c66ace0bf0780c9409"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/source_val_volumes.csv",
+      "size_bytes": 3921,
+      "sha256": "b4824deb04e9573273db87cdb8d0f9142e224ac2a7e32c499f8acbbb7ec9c01a"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/target_test_slices.csv",
+      "size_bytes": 127037,
+      "sha256": "f0aa2da840c2002ef8e27f05865c9fe86d3eb5872f1f27c13fbe36bc0e22c74c"
+    },
+    {
+      "category": "split_manifest",
+      "relative_path": "data/splits/prostate/lovo_UCL/target_test_volumes.csv",
+      "size_bytes": 3339,
+      "sha256": "3b5c4c2aa0a4ff1f252b195b39584ff59b79b4883dd446fcbbb51417a948b457"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BIDMC/fold_status.json",
+      "size_bytes": 128,
+      "sha256": "fc1bd77f7e16dc6a2f367d77380c6ad1eb6a2980a1a2ea1b1f9dbeadf513bd9c"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BIDMC/fold_summary.json",
+      "size_bytes": 21092,
+      "sha256": "ae63f14fc22a53d84ac0295467d0f5aaf12fbcbbe93b75c7c18f39cc8e8ff9ec"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BIDMC/per_patient_3d_b0_b8.csv",
+      "size_bytes": 5199,
+      "sha256": "8a2cb20dfe488bf47e64661e5bba7b5f016a3b5b214009869b1141f63d54bec3"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BIDMC/per_slice_decisions.csv",
+      "size_bytes": 28265,
+      "sha256": "3ea2e1e391b725ec9eff2c572cb7b2284c93d754453357d0a1e71a09412a05c7"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BMC/fold_status.json",
+      "size_bytes": 126,
+      "sha256": "2bd83ed8c345e19821ba89c92174e7da5343ab84a2b58cdc8a40a092d7c81d81"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BMC/fold_summary.json",
+      "size_bytes": 21110,
+      "sha256": "58fc311fe224e4e66ca278e13baf3dbaa5eddb867f108a440e70bfbf5bc23845"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BMC/per_patient_3d_b0_b8.csv",
+      "size_bytes": 12026,
+      "sha256": "b1d8c52ec630df34d5c5dbf8197345d39d186f3e6a343aa567097114634cc8f4"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_BMC/per_slice_decisions.csv",
+      "size_bytes": 86402,
+      "sha256": "edfbcaad85a51295511772511d0b7f5315a6b56b8f262ee41cb6a00e095844a1"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_I2CVB/fold_status.json",
+      "size_bytes": 128,
+      "sha256": "c6a912b8606346d254cd569badde4ce129226bcfdc54f81b649f87f52833bf16"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_I2CVB/fold_summary.json",
+      "size_bytes": 21271,
+      "sha256": "f2f4bf16394011ded60f5f4fc198d8e4647fae0fe7c4d2a06150231d1d33d2a5"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_I2CVB/per_patient_3d_b0_b8.csv",
+      "size_bytes": 8361,
+      "sha256": "8d6b4d3792a486739d68a0639ef65caf37c0f8370b729901dcbf7e5951b61587"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_I2CVB/per_slice_decisions.csv",
+      "size_bytes": 97095,
+      "sha256": "44baa09d2323631aa450b93a9ed0f663e38521487dd5e4443c8df93823b82fa1"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_RUNMC/fold_status.json",
+      "size_bytes": 128,
+      "sha256": "c519800c49402c8fa4f7e309f2a9f35ab788eb87de39287416297810f5a3e3d7"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_RUNMC/fold_summary.json",
+      "size_bytes": 20948,
+      "sha256": "85bc267f2c5b2d7b693ad64036b5bcac8f7fb285d9c100b1f65848c2e9de6ba5"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_RUNMC/per_patient_3d_b0_b8.csv",
+      "size_bytes": 13148,
+      "sha256": "169a9cae466f94a65880b75eb2916c6726091a3b5d1a2262dafa61244ffe5cc0"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_RUNMC/per_slice_decisions.csv",
+      "size_bytes": 68263,
+      "sha256": "3fd408f192b244e6a60a38c77a67487f3c04eb9455a3ef6ac0116b72604d667b"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_UCL/fold_status.json",
+      "size_bytes": 126,
+      "sha256": "361a34fe7f38fb1a8a383c6a29ae8900cadf9364307bb7370ae6a181a9da145f"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_UCL/fold_summary.json",
+      "size_bytes": 21048,
+      "sha256": "0d66540086d760950bc6b76fd9573c16e92ef042ec8fea349faadb8c1f54735b"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_UCL/per_patient_3d_b0_b8.csv",
+      "size_bytes": 5248,
+      "sha256": "890d80a0b9a5ca081f3e172a24b36ad82caee4f45426c0e2bdde516e3cfc5fa3"
+    },
+    {
+      "category": "outer_fold_result",
+      "relative_path": "results/outer_folds/fold_UCL/per_slice_decisions.csv",
+      "size_bytes": 26802,
+      "sha256": "019ed822e9711c09a462692fca6bce3cc6ad7f479a6fda8efac6b9606058362f"
+    },
+    {
+      "category": "aggregate_result",
+      "relative_path": "results/all_folds/aggregate_statistics.json",
+      "size_bytes": 19420,
+      "sha256": "f289c2bf73e2852c54e4edcd830744296c4c5272277c585c99ccff9d0a56e35a"
+    },
+    {
+      "category": "aggregate_result",
+      "relative_path": "results/all_folds/all_patients_5folds_b0_b8.csv",
+      "size_bytes": 54137,
+      "sha256": "1cd01fc63102e466b25ac544ba10b8c0cbf1ab17284112192abc0e4bdffe1387"
+    },
+    {
+      "category": "aggregate_result",
+      "relative_path": "results/all_folds/all_patients_6sites_incl_hk_exploratory.csv",
+      "size_bytes": 59876,
+      "sha256": "6bd3184fb2f40208ceccdb4c361ba10a76166aabb104b38a6d80807674d0ac5d"
+    },
+    {
+      "category": "aggregate_result",
+      "relative_path": "results/all_folds/macro_and_weighted_summary.csv",
+      "size_bytes": 1229,
+      "sha256": "66516ce060c7d413a03a6070206820eabd0491420fd7907b727f4a6db8efebc3"
+    },
+    {
+      "category": "aggregate_result",
+      "relative_path": "results/all_folds/sitewise_b0_b8_summary.csv",
+      "size_bytes": 6088,
+      "sha256": "6ada7319c9499c47f42afead24ad8b9dfc74cef83f06c80674d11346382c984a"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/b0_b5_comparison.png",
+      "size_bytes": 45121,
+      "sha256": "de49d415174a7e903b9eb2dbbb31e0d25abc43e8948a91d70483b513e5e00278"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/method_comparison_summary.csv",
+      "size_bytes": 806,
+      "sha256": "9c291eb8fe2b72c5e701bbb690cd9078bc6975bdc604fbd39a0cf12859c0833f"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/method_comparison_summary.json",
+      "size_bytes": 3504,
+      "sha256": "3f30536b0ca47eaeeb9f74bb9fa96c4e64b66e7bac9cc3cdbb788c677a4c4344"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/overlays/HK_Case38_z12.png",
+      "size_bytes": 392351,
+      "sha256": "8811cbec6cfc8f637705e6c66fa09bae8315e55d1bf3d1238aa4f83b45184f9c"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/overlays/HK_Case39_z11.png",
+      "size_bytes": 400872,
+      "sha256": "123eccbeeba04bef0e931793dea0b6ec06c1723db3a9d29e985217565ffbea73"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/overlays/HK_Case40_z10.png",
+      "size_bytes": 387760,
+      "sha256": "073b847ddaeeb26b2992b3d0c897c8ca7a8c479fc3721d1d4378de70d4c0f103"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/overlays/HK_Case41_z12.png",
+      "size_bytes": 413327,
+      "sha256": "22ea2389bd8bb8681048b3f0571561c5943cc9b1760316d6894b2c588645be04"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/per_patient_3d_results.csv",
+      "size_bytes": 5645,
+      "sha256": "c5b48bbd33ee6d4492afa5206422657202d7b7278fa1e40b74136c6a292c362e"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_label_free/sitewise_comparison.csv",
+      "size_bytes": 275,
+      "sha256": "b06f9c2057460f21ed6540515114af87c8e12873cc37a854d56f12ce18603644"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/b0_b5_comparison.png",
+      "size_bytes": 41887,
+      "sha256": "b30da1e3ba6b70222ee6288b3beed764fb06d2ab0f27eb6b8e7dc530f12248ca"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/method_comparison_summary.csv",
+      "size_bytes": 749,
+      "sha256": "90972f10204937b8e00f7b940292260c6e8f1074d46ec98fe22a1503650d6e20"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/method_comparison_summary.json",
+      "size_bytes": 3438,
+      "sha256": "ee8fca7b5cfc378c902b7e1f82797b37f8aa01b7b6a37c4bf60cf2f18d1df357"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case38_z12.png",
+      "size_bytes": 390095,
+      "sha256": "f70d54b68d67fe66fe20d21533b6b390c32e21cb34db0505c44034f5572f51da"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case39_z11.png",
+      "size_bytes": 398517,
+      "sha256": "29ffc56c64db515a1ea0829c7522b8723264fdea3dfb9f2e8bbfa8ab17e1c9fc"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case40_z10.png",
+      "size_bytes": 386164,
+      "sha256": "2654ba29309c7109f3fbe0da33f0fdad87960cbb1ec55f52ccb102662185df8b"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case41_z12.png",
+      "size_bytes": 401587,
+      "sha256": "e62c9b5ed5a459217d89dccc610462e6bfc8f53ec5f918fbadc92e93456f1b53"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case42_z13.png",
+      "size_bytes": 411308,
+      "sha256": "6b6d8585085d71dec2f46aba3d26a21e3e4e4f243a5023bc08a835216e7e05af"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case47_z11.png",
+      "size_bytes": 402251,
+      "sha256": "419ab867dcd6b37a3213f6d90bb079b2ec00bc9f4a54ff74c81371d12dbf1929"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case48_z14.png",
+      "size_bytes": 393272,
+      "sha256": "5e9d89935183311ddaa1aebca8476967b148d2d8f4ce25d398b2765705d97239"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_oracle_upper_bound/per_patient_3d_results.csv",
+      "size_bytes": 4955,
+      "sha256": "a560d29d1a0eeec4513e049b088f6689f3349a640b24d2b0a6cca119bcdc2b45"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_v2_exploratory/per_patient_3d_v2.csv",
+      "size_bytes": 2779,
+      "sha256": "176034c637ce36ba3214e511791dee0112079cb4d4f3e987e572a2939ac7628c"
+    },
+    {
+      "category": "hk_exploratory_result",
+      "relative_path": "results/metrics/prostate_HK_v2_exploratory/v2_exploratory_summary.json",
+      "size_bytes": 12052,
+      "sha256": "d597fc67288d1a75a92fc8c5b23537a1977f4c3bfbbc3d76768e18d5b9305840"
+    },
+    {
+      "category": "source_val_calibration_artifact",
+      "relative_path": "results/metrics/v2_source_calibration/cached_source_val_features.json",
+      "size_bytes": 702527,
+      "sha256": "e5b591b2fa89b756a41fd14fa62f89f260dd6e8b9c79c63b98534a33b787b72c"
+    },
+    {
+      "category": "source_val_calibration_artifact",
+      "relative_path": "results/metrics/v2_source_calibration/source_val_calibration_results.json",
+      "size_bytes": 49152,
+      "sha256": "ed8fbfa67631e50e28ed4dff4c2cd49cbf95cf65c991156e4c2c82b0f08c2688"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/affected_31_cases_details.json",
+      "size_bytes": 69098,
+      "sha256": "35861efdfd763d9683dac5985c1d5888d0b799b625d195312f53da03e0c311a8"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/all_116_cases_diagnosis.csv",
+      "size_bytes": 31114,
+      "sha256": "0e446c83c0f7e98581a361b4754055fb8a3336fc2e9ec9ac051e513abdc0013b"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/BMC_Case06_raw_voxel_overlay.png",
+      "size_bytes": 424385,
+      "sha256": "3685ffcfa53c0bd8ea7bb32ef96c71e33cbf130ac9f908ef15cb6482d69879f8"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/HK_Case38_reference.png",
+      "size_bytes": 312555,
+      "sha256": "52215c75aa7d54ff96466a2117bce47a5ff51f51f4bec2bce3a67074a68bfac8"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case00_raw_voxel_overlay.png",
+      "size_bytes": 330079,
+      "sha256": "3601292ca432622d71f264bd2f8c3837a9095002e63ab1458f99a10657d257bb"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case00_voxel_vs_resampled.png",
+      "size_bytes": 395841,
+      "sha256": "3d44284aa0a51b0efd079e11a4b7dc9e28988eac637766b27e976561a9d5b55f"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case01_raw_voxel_overlay.png",
+      "size_bytes": 383767,
+      "sha256": "899deea2b3d708f7e357c4bfda32b01ed731e295a756ace8483fcb0306240bc2"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case02_raw_voxel_overlay.png",
+      "size_bytes": 391914,
+      "sha256": "453315e111ae65d23369c3141cccfccfb8f1950ff665618051caf15a254115f8"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case15_raw_voxel_overlay.png",
+      "size_bytes": 381381,
+      "sha256": "b2093ef0987393fed79f4a3b4a4a12e91261d6637e6b3210f29b3c58f85a7da4"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case15_voxel_vs_resampled.png",
+      "size_bytes": 513553,
+      "sha256": "b4a558aad57d3d20418bff465c66845ca3404d84716cec4971855ff0dd2197e5"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case18_voxel_vs_resampled.png",
+      "size_bytes": 467066,
+      "sha256": "af88e1bc027ef89eaa633a4fed30f873392e4377936f708804b35b5c23f17525"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays/RUNMC_Case29_raw_voxel_overlay.png",
+      "size_bytes": 350991,
+      "sha256": "6551e5317405b2407c4cee13708153b8e98fb573fd971b8d84cc40d8999d0415"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case03_triplanar.png",
+      "size_bytes": 844206,
+      "sha256": "ee685eafdeec570e295d951bfdf1bb9b458caafce3b8550e387b0c9f5d9d2e96"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case04_triplanar.png",
+      "size_bytes": 783028,
+      "sha256": "cedf5ca3e79feea35deb2d1e4179a9109be230fae8f94ae68892916cdef1ea78"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case05_triplanar.png",
+      "size_bytes": 820259,
+      "sha256": "ff6f8dfe9d18be4e91974b98eb243889677761dd6d6e767bf6c0134dae52df21"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case06_triplanar.png",
+      "size_bytes": 870787,
+      "sha256": "3df180f6c14ed47e62c1bddad32b713c9ccc4c997dbde7f30e14fed239c064d1"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case07_triplanar.png",
+      "size_bytes": 747648,
+      "sha256": "5428590e8cd30cfc4a41926bb6ecd220aa2fae0b2a29439377ae5956abd33edd"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case08_triplanar.png",
+      "size_bytes": 756865,
+      "sha256": "5ae7916c3d851ae0e2a573095c3bf3682973aa0310ae41e2a8220b3ff88f2d1a"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case09_triplanar.png",
+      "size_bytes": 772838,
+      "sha256": "33f4b99355c8b59dab334bcf1d15bc09c1082f161b93eb1f90ff6c26163cfb08"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case10_triplanar.png",
+      "size_bytes": 779197,
+      "sha256": "55fbbdbd249f5f1f79d72bfe45b3505301b6f53f1b8aa31f869c84b17f839c48"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case11_triplanar.png",
+      "size_bytes": 780625,
+      "sha256": "7bd84391a67262509f46d97d90588ca280a5aaf1235f32f31bd655c78abb82bc"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case12_triplanar.png",
+      "size_bytes": 726009,
+      "sha256": "b00d229ab61a7a10c8749f2be5b0dbed098a39a414af768bf6000a580ce1caa1"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case13_triplanar.png",
+      "size_bytes": 822980,
+      "sha256": "25818ef84ca194d41c578784a2cae972a03c60ae5a6038f5d4d8c50087e03de2"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case14_triplanar.png",
+      "size_bytes": 804763,
+      "sha256": "d182e1e3470bd513e0a292b1e6c3349bab1b598d3106430836bb88c3f71b31fb"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case16_triplanar.png",
+      "size_bytes": 888529,
+      "sha256": "98e738cd256ba0008a774e2fd7388ec2bad7dcac5cb3fedbecd9a7abb03c2e4d"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case17_triplanar.png",
+      "size_bytes": 784784,
+      "sha256": "b339887fa8b3f6b98ed23f1b2aa72ba16a14db12b9a6bfcd373b46ba79f6254e"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case18_triplanar.png",
+      "size_bytes": 730237,
+      "sha256": "e359307d55d011525d86affcdd401223adbabbcc19990ba46625777cd0416c87"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case19_triplanar.png",
+      "size_bytes": 793579,
+      "sha256": "4db63c5a447966bbf4a7671c771d7621e040fa5e2b0e13eca09e0ac9007b3b3e"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case20_triplanar.png",
+      "size_bytes": 864400,
+      "sha256": "baf5da8e2c6ca14cfd34d7ab5ec60a7b47df97b9f65e4911c2c9493051531464"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case21_triplanar.png",
+      "size_bytes": 793090,
+      "sha256": "7c4716cd2a5cfc4d59bf8c0fed3af9511b32a523821c1bb5eb46a6ae737cd869"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case22_triplanar.png",
+      "size_bytes": 836168,
+      "sha256": "48f5c42c0f9943aa874b929ba01bd7caaeed40fa69613fc0940a05dede514438"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case23_triplanar.png",
+      "size_bytes": 801906,
+      "sha256": "9827abbf1b8b4f1d751cc81b53d98b7c103bae6ae419f87fb0a3d6774a6dd5ac"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case24_triplanar.png",
+      "size_bytes": 809998,
+      "sha256": "37b16cf71baeca8be87a9d48bcc7a0f4f68f0e3c850779da911c0189db4406db"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case25_triplanar.png",
+      "size_bytes": 840333,
+      "sha256": "5b26c2386a3bf45edf2c67878b33910204b1f62b4156eac0e0819a0a5e6c795b"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case26_triplanar.png",
+      "size_bytes": 808761,
+      "sha256": "491a50ec9cf19085dae97b879b0b0edd0f6b7ea5b1254f062d486b54684d605c"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case27_triplanar.png",
+      "size_bytes": 763367,
+      "sha256": "adb8ab68d6987a0287ed4b81e59fa6d5d89f05e5ca5a81c4814211452f96bee3"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/RUNMC_Case28_triplanar.png",
+      "size_bytes": 788982,
+      "sha256": "056490fd7d49e3f6fdc5cc7e4527e7e7969c4cbf353ce018fcbacdaaebe09e9e"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/contact_sheet_part1_12cases.png",
+      "size_bytes": 1444130,
+      "sha256": "50fda8daf59966b7109bf8948f81ec7c1fd352a40fa9c1f551ab583e78b890fc"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/overlays_v2/contact_sheet_part2_12cases.png",
+      "size_bytes": 1475628,
+      "sha256": "a0cb37273ca21de19a8183baa62bbe49f6f70831c1f1ef236858badbfc5f0f13"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/remaining_24_plus_case18_audit.json",
+      "size_bytes": 17047,
+      "sha256": "a38ae6de3580a8dcdb92e68cc55d8aff672276a4279c13be64652f8663ab3a0f"
+    },
+    {
+      "category": "affine_diagnosis_and_overlays",
+      "relative_path": "results/prostate_diagnosis/validation_correction_report.csv",
+      "size_bytes": 15179,
+      "sha256": "e6950b1730e133af5743548c97b5b211e757514db0cb97ec38e6f3b43273f058"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/all_folds_dice_comparison.png",
+      "size_bytes": 54553,
+      "sha256": "c02e516592abef6fccb92cdee85e299a3f17d52ec2f856e6ce3044da8f56a1fa"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/negative_transfer_severity.png",
+      "size_bytes": 60122,
+      "sha256": "a6b4fca066742217ccff544fe38f01cfd7c5493782575c830e724f5e17b02ad7"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/paired_b8_comparisons_forest.png",
+      "size_bytes": 62415,
+      "sha256": "203bef5423441cf2148307f536f173e7359eca45cb249246ddea5fd770f8dd7a"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/prostate_HK_training_curves.png",
+      "size_bytes": 87747,
+      "sha256": "ca86d8d3897d67140df3b31648222c47edd03dac9eca0951ada4d35944373ea4"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/prostate_sitewise_comparison.png",
+      "size_bytes": 51060,
+      "sha256": "8d6c1df973418166a61b643c921383bc15802b8ff0afb1543bb7600f849a9eba"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/risk_coverage_curves.png",
+      "size_bytes": 148669,
+      "sha256": "45b5d2cf588ec8af9016b86f754822e55a36447c351257b68b889cb6aa0eb2ad"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/sitewise_b0_b8_heatmap.png",
+      "size_bytes": 116507,
+      "sha256": "46999cf907f3d901edf7f0198bb2388a48431b3f68aa9635bbdcef610f23f429"
+    },
+    {
+      "category": "figure",
+      "relative_path": "results/figures/training_curves.png",
+      "size_bytes": 87747,
+      "sha256": "ca86d8d3897d67140df3b31648222c47edd03dac9eca0951ada4d35944373ea4"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "ecf1453d2998ee37f5cdc4f4c36490d3937b449fd127d86899c83966d462442a"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/box_locator_HK.pth",
+      "size_bytes": 1966205,
+      "sha256": "e852cb8f8875ad29b5ff7001a0640138146a2586d230056b8d5ba35acdc48455"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/prostate_HK/adapter_best.pth",
+      "size_bytes": 855561,
+      "sha256": "ecf1453d2998ee37f5cdc4f4c36490d3937b449fd127d86899c83966d462442a"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/prostate_HK/adapter_last.pth",
+      "size_bytes": 856201,
+      "sha256": "17a547df0e4d3d1f17d7f633a6deff14f8a4e0bfb0d724b4f7f06f511bacd219"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/prostate_HK/training_history.csv",
+      "size_bytes": 705,
+      "sha256": "8715c97e5acc212ee5eff79189fb1e585e9e2a7d8762d71c747824be218c1de3"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/prostate_HK/training_history.json",
+      "size_bytes": 2715,
+      "sha256": "fc175e5a19bff8900d6340c30700bf8210efc227b48195b9a868d58140b6f46a"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/training_history.csv",
+      "size_bytes": 705,
+      "sha256": "8715c97e5acc212ee5eff79189fb1e585e9e2a7d8762d71c747824be218c1de3"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/checkpoints/training_history.json",
+      "size_bytes": 2715,
+      "sha256": "fc175e5a19bff8900d6340c30700bf8210efc227b48195b9a868d58140b6f46a"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/configs/calibration_v2_HK.json",
+      "size_bytes": 10686,
+      "sha256": "2414ff26258ce0061d89aef552e01b8b20e87292f1d34da2ea5d5cde2e9b5eca"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/AFFINE_VISUAL_VERIFICATION_REPORT.md",
+      "size_bytes": 8426,
+      "sha256": "b836510163cf38d13f73dab55da8eac4604ac4d9fdc8240966faaa66a081426a"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/AGENTS.md",
+      "size_bytes": 3647,
+      "sha256": "995823877177c6a09063f9817ded2e038377649359ee943b298b3531fbbbff03"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/DATASET_GUIDE.md",
+      "size_bytes": 3353,
+      "sha256": "0bbbb4733e6818baace1918297fe7ebc884c004b887c50bd2c72d023648e4f7b"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/DATASET_VALIDATION_REPORT.md",
+      "size_bytes": 3911,
+      "sha256": "c08599311c959e0e57aa22fd9880c7c149b4f5255221f1ef57f31fe1dca22489"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/EXPERIMENTS.md",
+      "size_bytes": 2698,
+      "sha256": "86f19c027ba2490f619cba24668763e6943628956635da42af32deeadf7f93c0"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/EXPERIMENT_RESULTS.md",
+      "size_bytes": 5263,
+      "sha256": "f11bdb900b8ea1021cc0a7273838281738c0a334348ce191742700c1f75f60dc"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/FACULTY_DEMO_GUIDE.md",
+      "size_bytes": 6086,
+      "sha256": "0395f5aa63eedea3c5cf744db73846928298614f70c6729b936b88c730c9ef0e"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/LIMITATIONS.md",
+      "size_bytes": 3197,
+      "sha256": "4fe6d252a0549a9cb3aeb4efa1d285759cc59377cf42918647a62443f7e56ec4"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/PROGRESS.md",
+      "size_bytes": 2596,
+      "sha256": "9a0755bac09f6dc50ef781bf03850013691951c69f3acf8297ef00211561053c"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/PROJECT_SPEC.md",
+      "size_bytes": 4071,
+      "sha256": "1d304786cac2d930c03ed72a5ddbd9d16cad1b31677870dd619e3a99fb33e644"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/README.md",
+      "size_bytes": 2659,
+      "sha256": "511bf57eb28d42e535eab8ac3100ad183d0473dbeae5a713f44c9b68e3419992"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/SAFETY_GATE_DIAGNOSTIC_REPORT.md",
+      "size_bytes": 37618,
+      "sha256": "6d95caff3842fb58e7a4ca5cd91e67c864b44decdef2326f0164763b30b6a1c7"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/SAFETY_GATE_V1_V2_COMPARISON.md",
+      "size_bytes": 5458,
+      "sha256": "3d43ac9148aca9907b9797a0ac26eb2c19d65a5629102bdc48c51f64da3e49d5"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/SAFE_MEDSAM_V2_IMPLEMENTATION_REPORT.md",
+      "size_bytes": 7753,
+      "sha256": "c35eed81dfe40e14a37adcdc8306f142fe953143412dcb84b254a63c16669b5c"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/SOURCE_VALIDATION_CALIBRATION_REPORT.md",
+      "size_bytes": 8682,
+      "sha256": "317208f2f56acec500c46ef0d0ab2228013cb2f65e785570fad77bdacd6fcdc6"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/reports/TRAINING_GUIDE.md",
+      "size_bytes": 2070,
+      "sha256": "db32d8a9a674703196520548c474b7c3681fb7691fc1b5f40d5f40115665b9d6"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/b0_b5_comparison.png",
+      "size_bytes": 45121,
+      "sha256": "de49d415174a7e903b9eb2dbbb31e0d25abc43e8948a91d70483b513e5e00278"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/method_comparison_summary.csv",
+      "size_bytes": 806,
+      "sha256": "9c291eb8fe2b72c5e701bbb690cd9078bc6975bdc604fbd39a0cf12859c0833f"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/method_comparison_summary.json",
+      "size_bytes": 3504,
+      "sha256": "3f30536b0ca47eaeeb9f74bb9fa96c4e64b66e7bac9cc3cdbb788c677a4c4344"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/overlays/HK_Case38_z12.png",
+      "size_bytes": 392351,
+      "sha256": "8811cbec6cfc8f637705e6c66fa09bae8315e55d1bf3d1238aa4f83b45184f9c"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/overlays/HK_Case39_z11.png",
+      "size_bytes": 400872,
+      "sha256": "123eccbeeba04bef0e931793dea0b6ec06c1723db3a9d29e985217565ffbea73"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/overlays/HK_Case40_z10.png",
+      "size_bytes": 387760,
+      "sha256": "073b847ddaeeb26b2992b3d0c897c8ca7a8c479fc3721d1d4378de70d4c0f103"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/overlays/HK_Case41_z12.png",
+      "size_bytes": 413327,
+      "sha256": "22ea2389bd8bb8681048b3f0571561c5943cc9b1760316d6894b2c588645be04"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/per_patient_3d_results.csv",
+      "size_bytes": 5645,
+      "sha256": "c5b48bbd33ee6d4492afa5206422657202d7b7278fa1e40b74136c6a292c362e"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_label_free/sitewise_comparison.csv",
+      "size_bytes": 275,
+      "sha256": "b06f9c2057460f21ed6540515114af87c8e12873cc37a854d56f12ce18603644"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/b0_b5_comparison.png",
+      "size_bytes": 41887,
+      "sha256": "b30da1e3ba6b70222ee6288b3beed764fb06d2ab0f27eb6b8e7dc530f12248ca"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/method_comparison_summary.csv",
+      "size_bytes": 749,
+      "sha256": "90972f10204937b8e00f7b940292260c6e8f1074d46ec98fe22a1503650d6e20"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/method_comparison_summary.json",
+      "size_bytes": 3438,
+      "sha256": "ee8fca7b5cfc378c902b7e1f82797b37f8aa01b7b6a37c4bf60cf2f18d1df357"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case38_z12.png",
+      "size_bytes": 390095,
+      "sha256": "f70d54b68d67fe66fe20d21533b6b390c32e21cb34db0505c44034f5572f51da"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case39_z11.png",
+      "size_bytes": 398517,
+      "sha256": "29ffc56c64db515a1ea0829c7522b8723264fdea3dfb9f2e8bbfa8ab17e1c9fc"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case40_z10.png",
+      "size_bytes": 386164,
+      "sha256": "2654ba29309c7109f3fbe0da33f0fdad87960cbb1ec55f52ccb102662185df8b"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case41_z12.png",
+      "size_bytes": 401587,
+      "sha256": "e62c9b5ed5a459217d89dccc610462e6bfc8f53ec5f918fbadc92e93456f1b53"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case42_z13.png",
+      "size_bytes": 411308,
+      "sha256": "6b6d8585085d71dec2f46aba3d26a21e3e4e4f243a5023bc08a835216e7e05af"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case47_z11.png",
+      "size_bytes": 402251,
+      "sha256": "419ab867dcd6b37a3213f6d90bb079b2ec00bc9f4a54ff74c81371d12dbf1929"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/overlays/HK_Case48_z14.png",
+      "size_bytes": 393272,
+      "sha256": "5e9d89935183311ddaa1aebca8476967b148d2d8f4ce25d398b2765705d97239"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_oracle_upper_bound/per_patient_3d_results.csv",
+      "size_bytes": 4955,
+      "sha256": "a560d29d1a0eeec4513e049b088f6689f3349a640b24d2b0a6cca119bcdc2b45"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_v2_exploratory/per_patient_3d_v2.csv",
+      "size_bytes": 2779,
+      "sha256": "176034c637ce36ba3214e511791dee0112079cb4d4f3e987e572a2939ac7628c"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/prostate_HK_v2_exploratory/v2_exploratory_summary.json",
+      "size_bytes": 12052,
+      "sha256": "d597fc67288d1a75a92fc8c5b23537a1977f4c3bfbbc3d76768e18d5b9305840"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/v2_source_calibration/cached_source_val_features.json",
+      "size_bytes": 702527,
+      "sha256": "e5b591b2fa89b756a41fd14fa62f89f260dd6e8b9c79c63b98534a33b787b72c"
+    },
+    {
+      "category": "hk_preserved_backup",
+      "relative_path": "backups/hk_prototype_backup_20261222/results/metrics/v2_source_calibration/source_val_calibration_results.json",
+      "size_bytes": 49152,
+      "sha256": "ed8fbfa67631e50e28ed4dff4c2cd49cbf95cf65c991156e4c2c82b0f08c2688"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "AFFINE_VISUAL_VERIFICATION_REPORT.md",
+      "size_bytes": 8426,
+      "sha256": "b836510163cf38d13f73dab55da8eac4604ac4d9fdc8240966faaa66a081426a"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "AGENTS.md",
+      "size_bytes": 3647,
+      "sha256": "995823877177c6a09063f9817ded2e038377649359ee943b298b3531fbbbff03"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "ALL_FOLDS_EXPERIMENT_REPORT.md",
+      "size_bytes": 4910,
+      "sha256": "e9260f5c74493333a1631a42343155eb56865a4aec53b0a0b13cfaa280f1073a"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "CROSS_SITE_GENERALIZATION_REPORT.md",
+      "size_bytes": 2862,
+      "sha256": "fa3d7ce8dd176d78936349ae364cb783ec0839bff28cf0c2245bd6e2b8e17b5b"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "DATASET_GUIDE.md",
+      "size_bytes": 3353,
+      "sha256": "0bbbb4733e6818baace1918297fe7ebc884c004b887c50bd2c72d023648e4f7b"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "DATASET_VALIDATION_REPORT.md",
+      "size_bytes": 3911,
+      "sha256": "c08599311c959e0e57aa22fd9880c7c149b4f5255221f1ef57f31fe1dca22489"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "EXPERIMENTS.md",
+      "size_bytes": 2698,
+      "sha256": "86f19c027ba2490f619cba24668763e6943628956635da42af32deeadf7f93c0"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "EXPERIMENT_RESULTS.md",
+      "size_bytes": 5263,
+      "sha256": "f11bdb900b8ea1021cc0a7273838281738c0a334348ce191742700c1f75f60dc"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "FACULTY_DEMO_GUIDE.md",
+      "size_bytes": 3736,
+      "sha256": "6d2680ffeed2054a0d9f30a4b3dbc44fe6a4e14d3381a3249b3bd4ac0971a5f9"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "FROZEN_OUTER_FOLD_PROTOCOL.md",
+      "size_bytes": 8105,
+      "sha256": "78cb932aa68d22c1c8d44e7728f72c2f79b8d6202763d8e6f0aff84ac1c993c5"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "LIMITATIONS.md",
+      "size_bytes": 2806,
+      "sha256": "b91ac6816d04fcd08c702cdab071400ab8d17895a7d7484f13dc030a7dd96a8a"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "PROGRESS.md",
+      "size_bytes": 2596,
+      "sha256": "9a0755bac09f6dc50ef781bf03850013691951c69f3acf8297ef00211561053c"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "PROJECT_SPEC.md",
+      "size_bytes": 4071,
+      "sha256": "1d304786cac2d930c03ed72a5ddbd9d16cad1b31677870dd619e3a99fb33e644"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "README.md",
+      "size_bytes": 2659,
+      "sha256": "511bf57eb28d42e535eab8ac3100ad183d0473dbeae5a713f44c9b68e3419992"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "SAFETY_GATE_DIAGNOSTIC_REPORT.md",
+      "size_bytes": 37618,
+      "sha256": "6d95caff3842fb58e7a4ca5cd91e67c864b44decdef2326f0164763b30b6a1c7"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "SAFETY_GATE_GENERALIZATION_REPORT.md",
+      "size_bytes": 4780,
+      "sha256": "60caa7c1efd131703561b540f44e7be991b72ce7d71ef211eeaab70fc634ad07"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "SAFETY_GATE_V1_V2_COMPARISON.md",
+      "size_bytes": 5458,
+      "sha256": "3d43ac9148aca9907b9797a0ac26eb2c19d65a5629102bdc48c51f64da3e49d5"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "SAFE_MEDSAM_V2_IMPLEMENTATION_REPORT.md",
+      "size_bytes": 7753,
+      "sha256": "c35eed81dfe40e14a37adcdc8306f142fe953143412dcb84b254a63c16669b5c"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "SOURCE_VALIDATION_CALIBRATION_REPORT.md",
+      "size_bytes": 8682,
+      "sha256": "317208f2f56acec500c46ef0d0ab2228013cb2f65e785570fad77bdacd6fcdc6"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "STATISTICAL_ANALYSIS_REPORT.md",
+      "size_bytes": 3712,
+      "sha256": "f9056b92503632a79a466a54363a7c3a28817fb61589362f1f20c679c9c94736"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "TARGET_LEAKAGE_AUDIT.md",
+      "size_bytes": 2647,
+      "sha256": "0b388d21325838e3d462333f95a0493795ed2db05937cf943a3c28ad5a73aab5"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "TRAINING_GUIDE.md",
+      "size_bytes": 2070,
+      "sha256": "db32d8a9a674703196520548c474b7c3681fb7691fc1b5f40d5f40115665b9d6"
+    },
+    {
+      "category": "report_or_documentation",
+      "relative_path": "TRAINING_RUNTIME_REPORT.md",
+      "size_bytes": 2913,
+      "sha256": "61bd394a7903804741cf37cfc4ab13dfa85352d49fef75d0fee316dc906d8d88"
+    },
+    {
+      "category": "external_frozen_backbone",
+      "relative_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/MedSAM/work_dir/MedSAM/medsam_vit_b.pth",
+      "size_bytes": 375049145,
+      "sha256": "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74"
+    }
+  ]
+}

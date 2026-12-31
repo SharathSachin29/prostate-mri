@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "schema": 3,
+    "kind": "frozen_B0_B8_external_reference",
+    "held_out": "BMC",
+    "origin": "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM",
+    "note": "Completed externally by PID 792 in Desktop/SAFE-MedSAM; unmodified read-only reference receipt."
+  },
+  "artifact_sha256": "487167edff7f6386e5fb0f6463306eb585e168a9967c3a833dffc7cb3732aa91",
+  "created_at": "2026-12-23T13:09:30.376928+00:00"
+}

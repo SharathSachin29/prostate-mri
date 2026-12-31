@@ -1,0 +1,460 @@
+{
+  "label": "EXPLORATORY ONLY \u2014 HK was previously examined; NOT an untouched confirmatory test set.",
+  "calibration_version": "safe_medsam_v2.0",
+  "calibration_config_path": "configs/calibration_v2_HK.json",
+  "selected_b8_candidate": "B8_drift_cov90",
+  "target_site": "HK",
+  "prompt_mode": "source_predicted",
+  "harm_threshold": 0.005,
+  "peak_gpu_vram_mb": 615.1,
+  "state_integrity": {
+    "rollback_checks": 45,
+    "rollback_max_abs_diff": 0.0,
+    "episodic_checks": 162,
+    "episodic_max_abs_diff": 0.0
+  },
+  "methods": {
+    "B0": {
+      "method": "B0",
+      "mean_3d_dice": 0.7564,
+      "std_3d_dice": 0.1132,
+      "mean_3d_iou": 0.6197,
+      "mean_3d_hd95_mm": 14.606,
+      "patient_neg_transfer_lt_0": 0.75,
+      "patient_neg_transfer_lt_thr": 0.5833,
+      "paired_vs_B1": {
+        "n": 12,
+        "mean_diff": -0.00968,
+        "median_diff": -0.00891,
+        "std_diff": 0.018,
+        "cohens_dz": -0.538,
+        "ci95_bootstrap": [
+          -0.01931,
+          -7e-05
+        ],
+        "ci95_t": [
+          -0.02112,
+          0.00176
+        ],
+        "ttest_p": 0.0894,
+        "wilcoxon_p": 0.064,
+        "improved": 3,
+        "harmed": 9,
+        "unchanged": 0
+      }
+    },
+    "B1": {
+      "method": "B1",
+      "mean_3d_dice": 0.7661,
+      "std_3d_dice": 0.112,
+      "mean_3d_iou": 0.6324,
+      "mean_3d_hd95_mm": 14.261,
+      "patient_neg_transfer_lt_0": 0.0,
+      "patient_neg_transfer_lt_thr": 0.0,
+      "paired_vs_B1": null
+    },
+    "B4": {
+      "method": "B4",
+      "mean_3d_dice": 0.7694,
+      "std_3d_dice": 0.1153,
+      "mean_3d_iou": 0.6375,
+      "mean_3d_hd95_mm": 14.082,
+      "patient_neg_transfer_lt_0": 0.5,
+      "patient_neg_transfer_lt_thr": 0.1667,
+      "paired_vs_B1": {
+        "n": 12,
+        "mean_diff": 0.00335,
+        "median_diff": 0.00215,
+        "std_diff": 0.00803,
+        "cohens_dz": 0.417,
+        "ci95_bootstrap": [
+          -0.00092,
+          0.00779
+        ],
+        "ci95_t": [
+          -0.00176,
+          0.00845
+        ],
+        "ttest_p": 0.1767,
+        "wilcoxon_p": 0.2661,
+        "improved": 6,
+        "harmed": 6,
+        "unchanged": 0
+      },
+      "gate_eval": {
+        "n_eval_slices": 162,
+        "n_gt_pos_slices": 140,
+        "n_patients": 12,
+        "harm_threshold": 0.005,
+        "acceptance_rate_micro": 1.0,
+        "rollback_rate_micro": 0.0,
+        "rollback_count": 0,
+        "rollback_rate_macro_patient": 0.0,
+        "slice_cand_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_thr": 0.3333,
+        "false_accept_harm_rate_any": 1.0,
+        "false_reject_beneficial_rate_any": 0.0,
+        "false_accept_harm_rate_mat": 1.0,
+        "false_reject_beneficial_rate_mat": 0.0,
+        "cand_mean_slice_gain": 0.00032,
+        "final_mean_slice_gain": 0.00032,
+        "cand_harm_severity_mean": -0.01832,
+        "final_harm_severity_mean": -0.01832,
+        "final_harm_severity_worst": -0.17097,
+        "candidate_harm_detection_lt_0": {
+          "auroc": 0.5828,
+          "auprc": 0.5014,
+          "n_positive": 70,
+          "n_negative": 92
+        },
+        "candidate_harm_detection_lt_thr": {
+          "auroc": 0.5331,
+          "auprc": 0.3607,
+          "n_positive": 54,
+          "n_negative": 108
+        }
+      },
+      "rejection_reason_counts": {}
+    },
+    "B6": {
+      "method": "B6",
+      "mean_3d_dice": 0.7657,
+      "std_3d_dice": 0.1147,
+      "mean_3d_iou": 0.6324,
+      "mean_3d_hd95_mm": 14.272,
+      "patient_neg_transfer_lt_0": 0.5833,
+      "patient_neg_transfer_lt_thr": 0.1667,
+      "paired_vs_B1": {
+        "n": 12,
+        "mean_diff": -0.00039,
+        "median_diff": -0.00154,
+        "std_diff": 0.00512,
+        "cohens_dz": -0.076,
+        "ci95_bootstrap": [
+          -0.00305,
+          0.00244
+        ],
+        "ci95_t": [
+          -0.00364,
+          0.00286
+        ],
+        "ttest_p": 0.796,
+        "wilcoxon_p": 0.6772,
+        "improved": 5,
+        "harmed": 7,
+        "unchanged": 0
+      },
+      "gate_eval": {
+        "n_eval_slices": 162,
+        "n_gt_pos_slices": 140,
+        "n_patients": 12,
+        "harm_threshold": 0.005,
+        "acceptance_rate_micro": 0.7222,
+        "rollback_rate_micro": 0.2778,
+        "rollback_count": 45,
+        "rollback_rate_macro_patient": 0.2874,
+        "slice_cand_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_0": 0.3395,
+        "slice_final_neg_transfer_lt_thr": 0.2469,
+        "false_accept_harm_rate_any": 0.7857,
+        "false_reject_beneficial_rate_any": 0.2571,
+        "false_accept_harm_rate_mat": 0.7407,
+        "false_reject_beneficial_rate_mat": 0.2963,
+        "cand_mean_slice_gain": 0.00032,
+        "final_mean_slice_gain": 0.00119,
+        "cand_harm_severity_mean": -0.01832,
+        "final_harm_severity_mean": -0.01114,
+        "final_harm_severity_worst": -0.07299,
+        "candidate_harm_detection_lt_0": {
+          "auroc": 0.373,
+          "auprc": 0.41,
+          "n_positive": 70,
+          "n_negative": 92
+        },
+        "candidate_harm_detection_lt_thr": {
+          "auroc": 0.4705,
+          "auprc": 0.3808,
+          "n_positive": 54,
+          "n_negative": 108
+        }
+      },
+      "rejection_reason_counts": {
+        "excessive_foreground_area_change": 35,
+        "low_pre_post_prediction_stability": 37,
+        "high_post_adaptation_entropy": 4,
+        "poor_prompt_consistency": 4
+      }
+    },
+    "B7": {
+      "method": "B7",
+      "mean_3d_dice": 0.7694,
+      "std_3d_dice": 0.1153,
+      "mean_3d_iou": 0.6375,
+      "mean_3d_hd95_mm": 14.082,
+      "patient_neg_transfer_lt_0": 0.5,
+      "patient_neg_transfer_lt_thr": 0.1667,
+      "paired_vs_B1": {
+        "n": 12,
+        "mean_diff": 0.00335,
+        "median_diff": 0.00215,
+        "std_diff": 0.00803,
+        "cohens_dz": 0.417,
+        "ci95_bootstrap": [
+          -0.00092,
+          0.00779
+        ],
+        "ci95_t": [
+          -0.00176,
+          0.00845
+        ],
+        "ttest_p": 0.1767,
+        "wilcoxon_p": 0.2661,
+        "improved": 6,
+        "harmed": 6,
+        "unchanged": 0
+      },
+      "gate_eval": {
+        "n_eval_slices": 162,
+        "n_gt_pos_slices": 140,
+        "n_patients": 12,
+        "harm_threshold": 0.005,
+        "acceptance_rate_micro": 1.0,
+        "rollback_rate_micro": 0.0,
+        "rollback_count": 0,
+        "rollback_rate_macro_patient": 0.0,
+        "slice_cand_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_thr": 0.3333,
+        "false_accept_harm_rate_any": 1.0,
+        "false_reject_beneficial_rate_any": 0.0,
+        "false_accept_harm_rate_mat": 1.0,
+        "false_reject_beneficial_rate_mat": 0.0,
+        "cand_mean_slice_gain": 0.00032,
+        "final_mean_slice_gain": 0.00032,
+        "cand_harm_severity_mean": -0.01832,
+        "final_harm_severity_mean": -0.01832,
+        "final_harm_severity_worst": -0.17097,
+        "candidate_harm_detection_lt_0": {
+          "auroc": 0.5828,
+          "auprc": 0.5014,
+          "n_positive": 70,
+          "n_negative": 92
+        },
+        "candidate_harm_detection_lt_thr": {
+          "auroc": 0.5331,
+          "auprc": 0.3607,
+          "n_positive": 54,
+          "n_negative": 108
+        }
+      },
+      "rejection_reason_counts": {}
+    },
+    "B8": {
+      "method": "B8",
+      "mean_3d_dice": 0.7694,
+      "std_3d_dice": 0.1153,
+      "mean_3d_iou": 0.6375,
+      "mean_3d_hd95_mm": 14.082,
+      "patient_neg_transfer_lt_0": 0.5,
+      "patient_neg_transfer_lt_thr": 0.1667,
+      "paired_vs_B1": {
+        "n": 12,
+        "mean_diff": 0.00335,
+        "median_diff": 0.00215,
+        "std_diff": 0.00803,
+        "cohens_dz": 0.417,
+        "ci95_bootstrap": [
+          -0.00092,
+          0.00779
+        ],
+        "ci95_t": [
+          -0.00176,
+          0.00845
+        ],
+        "ttest_p": 0.1767,
+        "wilcoxon_p": 0.2661,
+        "improved": 6,
+        "harmed": 6,
+        "unchanged": 0
+      },
+      "gate_eval": {
+        "n_eval_slices": 162,
+        "n_gt_pos_slices": 140,
+        "n_patients": 12,
+        "harm_threshold": 0.005,
+        "acceptance_rate_micro": 1.0,
+        "rollback_rate_micro": 0.0,
+        "rollback_count": 0,
+        "rollback_rate_macro_patient": 0.0,
+        "slice_cand_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_0": 0.4321,
+        "slice_final_neg_transfer_lt_thr": 0.3333,
+        "false_accept_harm_rate_any": 1.0,
+        "false_reject_beneficial_rate_any": 0.0,
+        "false_accept_harm_rate_mat": 1.0,
+        "false_reject_beneficial_rate_mat": 0.0,
+        "cand_mean_slice_gain": 0.00032,
+        "final_mean_slice_gain": 0.00032,
+        "cand_harm_severity_mean": -0.01832,
+        "final_harm_severity_mean": -0.01832,
+        "final_harm_severity_worst": -0.17097,
+        "candidate_harm_detection_lt_0": {
+          "auroc": 0.5828,
+          "auprc": 0.5014,
+          "n_positive": 70,
+          "n_negative": 92
+        },
+        "candidate_harm_detection_lt_thr": {
+          "auroc": 0.5331,
+          "auprc": 0.3607,
+          "n_positive": 54,
+          "n_negative": 108
+        }
+      },
+      "rejection_reason_counts": {}
+    }
+  },
+  "paired_comparisons": {
+    "B6_minus_B1": {
+      "n": 12,
+      "mean_diff": -0.00039,
+      "median_diff": -0.00154,
+      "std_diff": 0.00512,
+      "cohens_dz": -0.076,
+      "ci95_bootstrap": [
+        -0.00305,
+        0.00244
+      ],
+      "ci95_t": [
+        -0.00364,
+        0.00286
+      ],
+      "ttest_p": 0.796,
+      "wilcoxon_p": 0.6772,
+      "improved": 5,
+      "harmed": 7,
+      "unchanged": 0
+    },
+    "B7_minus_B1": {
+      "n": 12,
+      "mean_diff": 0.00335,
+      "median_diff": 0.00215,
+      "std_diff": 0.00803,
+      "cohens_dz": 0.417,
+      "ci95_bootstrap": [
+        -0.00092,
+        0.00779
+      ],
+      "ci95_t": [
+        -0.00176,
+        0.00845
+      ],
+      "ttest_p": 0.1767,
+      "wilcoxon_p": 0.2661,
+      "improved": 6,
+      "harmed": 6,
+      "unchanged": 0
+    },
+    "B8_minus_B1": {
+      "n": 12,
+      "mean_diff": 0.00335,
+      "median_diff": 0.00215,
+      "std_diff": 0.00803,
+      "cohens_dz": 0.417,
+      "ci95_bootstrap": [
+        -0.00092,
+        0.00779
+      ],
+      "ci95_t": [
+        -0.00176,
+        0.00845
+      ],
+      "ttest_p": 0.1767,
+      "wilcoxon_p": 0.2661,
+      "improved": 6,
+      "harmed": 6,
+      "unchanged": 0
+    },
+    "B8_minus_B0": {
+      "n": 12,
+      "mean_diff": 0.01303,
+      "median_diff": 0.01363,
+      "std_diff": 0.01417,
+      "cohens_dz": 0.919,
+      "ci95_bootstrap": [
+        0.00556,
+        0.02073
+      ],
+      "ci95_t": [
+        0.00402,
+        0.02203
+      ],
+      "ttest_p": 0.0087,
+      "wilcoxon_p": 0.0049,
+      "improved": 11,
+      "harmed": 1,
+      "unchanged": 0
+    },
+    "B8_minus_B4": {
+      "n": 12,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "std_diff": 0.0,
+      "cohens_dz": 0.0,
+      "ci95_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "ci95_t": [
+        0.0,
+        0.0
+      ],
+      "ttest_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "improved": 0,
+      "harmed": 0,
+      "unchanged": 12
+    },
+    "B8_minus_B6": {
+      "n": 12,
+      "mean_diff": 0.00374,
+      "median_diff": 0.00364,
+      "std_diff": 0.00466,
+      "cohens_dz": 0.802,
+      "ci95_bootstrap": [
+        0.00124,
+        0.00625
+      ],
+      "ci95_t": [
+        0.00078,
+        0.0067
+      ],
+      "ttest_p": 0.018,
+      "wilcoxon_p": 0.0269,
+      "improved": 9,
+      "harmed": 3,
+      "unchanged": 0
+    },
+    "B8_minus_B7": {
+      "n": 12,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "std_diff": 0.0,
+      "cohens_dz": 0.0,
+      "ci95_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "ci95_t": [
+        0.0,
+        0.0
+      ],
+      "ttest_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "improved": 0,
+      "harmed": 0,
+      "unchanged": 12
+    }
+  }
+}

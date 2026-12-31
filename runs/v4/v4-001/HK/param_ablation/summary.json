@@ -1,0 +1,50 @@
+{
+  "16": {
+    "params": {
+      "total": 93746304,
+      "trainable": 10832,
+      "frozen": 93735472,
+      "adapter_params": 10832,
+      "trainable_pct": 0.011554588861444608
+    },
+    "source_val": {
+      "patient_dice_clean": 0.8606018170792284,
+      "patient_dice_shifted": 0.8466220498065674,
+      "foreground_slice_dice_clean": 0.8102149938600546
+    },
+    "target_dice": 0.8332270712958892,
+    "target_hd95": 9.438848898313907
+  },
+  "32": {
+    "params": {
+      "total": 93761488,
+      "trainable": 26016,
+      "frozen": 93735472,
+      "adapter_params": 26016,
+      "trainable_pct": 0.02774699991962585
+    },
+    "source_val": {
+      "patient_dice_clean": 0.8639804780392925,
+      "patient_dice_shifted": 0.841670173174296,
+      "foreground_slice_dice_clean": 0.8101439197797122
+    },
+    "target_dice": 0.8337516485464823,
+    "target_hd95": 9.384122007408067
+  },
+  "128": {
+    "params": {
+      "total": 93949360,
+      "trainable": 213888,
+      "frozen": 93735472,
+      "adapter_params": 213888,
+      "trainable_pct": 0.22766307295760185
+    },
+    "source_val": {
+      "patient_dice_clean": 0.8630286842433131,
+      "patient_dice_shifted": 0.8550474124311642,
+      "foreground_slice_dice_clean": 0.8127762190349561
+    },
+    "target_dice": 0.8243454991570931,
+    "target_hd95": 9.58230944072696
+  }
+}

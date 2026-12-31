@@ -1,0 +1,21 @@
+{
+  "selected_mode": "predicted",
+  "reports": {
+    "oracle_perturbed": {
+      "patient_dice": 0.8435274541880041,
+      "foreground_slice_dice": 0.8146210601135415
+    },
+    "noisy": {
+      "patient_dice": 0.8610896126624797,
+      "foreground_slice_dice": 0.8365489443190699
+    },
+    "predicted": {
+      "patient_dice": 0.8644763549801291,
+      "foreground_slice_dice": 0.8291240887719998
+    },
+    "mix": {
+      "patient_dice": 0.8607214437117784,
+      "foreground_slice_dice": 0.8321639249721094
+    }
+  }
+}

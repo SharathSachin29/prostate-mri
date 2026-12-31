@@ -1,0 +1,7 @@
+site,role,n_patients,B0_mean_3d_dice,B1_mean_3d_dice
+BIDMC,Source Val,2,0.8992,0.9377
+BMC,Source Val,4,0.9185,0.9353
+I2CVB,Source Val,3,0.9132,0.9481
+RUNMC,Source Val,4,0.9154,0.9328
+UCL,Source Val,2,0.9032,0.9438
+HK (Unseen),Target Test (Label-Free),12,0.7564,0.7661

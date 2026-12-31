@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "schema": 3,
+    "kind": "frozen_B0_B8_external_reference",
+    "held_out": "UCL",
+    "origin": "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM",
+    "note": "Completed externally by PID 792 in Desktop/SAFE-MedSAM; unmodified read-only reference receipt."
+  },
+  "artifact_sha256": "c4ada790d9a7a9dfacb083ef9cd01d6e53a4b04059dfb50cb347da470aef0dd1",
+  "created_at": "2026-12-23T13:09:31.198628+00:00"
+}

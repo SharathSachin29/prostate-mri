@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dll
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+*env/
+.venv/
+
+# Large model checkpoints & weights
+checkpoints/*
+!checkpoints/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Medical datasets, patient metadata, masks & cached embeddings
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+data/uploads/*
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.raw
+*.nrrd
+*.dcm
+*.npz
+*.npy
+
+# Archives & large binary outputs
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Experiment transient outputs, logs, predictions & backups
+backups/
+experiments/*/
+results/logs/
+results/masks/
+results/demo/
+results/**/overlays/
+runs/logs/
+runs/**/predictions/
+runs/**/raw/
+runs/**/tmp/
+runs/**/embeddings/
+runs/**/*.nii*
+runs/**/*.pth
+runs/**/*.pt
+runs/**/*.safetensors
+
+# Secrets, tokens & local overrides
+configs/local_paths.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credential*
+*token*
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Unrelated projects (strictly excluded)
+*cardiac*
+*mnms*
+*sunnybrook*

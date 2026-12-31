@@ -1,0 +1,67 @@
+[
+  {
+    "patient_id": "UCL_Case01",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case01.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case26",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case26.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case27",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case27.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case28",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case28.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case29",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case29.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case30",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case30.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case31",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case31.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case32",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case32.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case33",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case33.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case34",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case34.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case35",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case35.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case36",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case36.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case37",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case37.nii.gz"
+  }
+]

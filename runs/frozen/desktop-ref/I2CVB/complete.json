@@ -1,0 +1,20 @@
+{
+  "site": "I2CVB",
+  "origin_status": {
+    "site": "I2CVB",
+    "status": "completed",
+    "completed_at_utc": "2026-12-23T08:39:56.320011+00:00",
+    "total_sec": 3202.36
+  },
+  "artifact_sha256": {
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_I2CVB/fold_status.json": "c6a912b8606346d254cd569badde4ce129226bcfdc54f81b649f87f52833bf16",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_I2CVB/fold_summary.json": "f2f4bf16394011ded60f5f4fc198d8e4647fae0fe7c4d2a06150231d1d33d2a5",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_I2CVB/per_patient_3d_b0_b8.csv": "8d6b4d3792a486739d68a0639ef65caf37c0f8370b729901dcbf7e5951b61587",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_I2CVB/per_slice_decisions.csv": "44baa09d2323631aa450b93a9ed0f663e38521487dd5e4443c8df93823b82fa1",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/configs/calibration_v2_I2CVB.json": "670e683827362de67542244b47c3e82f0f91f97235aa0d1650c63181a9b590c0",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/box_locator_I2CVB.pth": "65bc4bd301c4f8319ee61b00a0700eba6eebbaa4c323abb64ebe5bef140adc50",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_I2CVB/adapter_best.pth": "50263a3ad757dbea97b27c2012c6d8ef5664be5d83c33ef24eaaa1d593f56e7b",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_I2CVB/training_done.json": "8bdb99bff7aca81f0b0dfb0c8aeaba9393f5f25b085a4f6d07bf1b15a2718b0b"
+  },
+  "sealed_at_utc": "2026-12-23T13:09:30.680934+00:00"
+}

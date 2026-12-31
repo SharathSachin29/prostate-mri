@@ -1,0 +1,11 @@
+{
+    "channel_names": {
+        "0": "T2MRI"
+    },
+    "labels": {
+        "background": 0,
+        "prostate": 1
+    },
+    "numTraining": 116,
+    "file_ending": ".nii.gz"
+}

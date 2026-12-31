@@ -1,0 +1,74 @@
+[
+  {
+    "patient_id": "HK_Case38",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case38.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case38_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case39",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case39.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case39_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case40",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case40.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case40_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case41",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case41.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case41_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case42",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case42.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case42_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case43",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case43.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case43_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case44",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case44.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case44_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case45",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case45.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case45_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case46",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case46.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case46_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case47",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case47.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case47_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case48",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case48.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case48_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case49",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case49.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case49_segmentation.nii.gz"
+  }
+]

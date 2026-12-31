@@ -1,0 +1,7 @@
+method,prompt_mode,mean_3d_dice,std_3d_dice,mean_3d_iou,mean_3d_hd95_mm,mean_adaptation_gain_vs_ref,negative_transfer_rate,harmed_patients,improved_patients,safety_acceptance_rate,rollback_rate,failure_detection_auroc,mean_slice_inf_sec,peak_gpu_vram_mb
+B0,oracle,0.9114,0.0155,0.8375,2.939,-0.0216,0.9167,11,1,1.0,0.0,0.5,0.0237,615.2
+B1,oracle,0.933,0.0165,0.8748,2.196,0.0,0.0,0,0,1.0,0.0,,0.0199,615.2
+B2,oracle,0.9199,0.0169,0.8522,2.683,-0.013,0.9167,11,1,1.0,0.0,0.3,0.4183,615.2
+B3,oracle,0.9301,0.0142,0.8696,2.336,-0.0029,0.75,9,3,1.0,0.0,0.5156,0.4349,615.2
+B4,oracle,0.923,0.0167,0.8575,2.557,-0.01,0.9167,11,1,1.0,0.0,0.2593,0.4304,615.2
+B5,oracle,0.9273,0.0147,0.8648,2.368,-0.0057,0.9167,11,1,0.7798,0.2202,0.4857,0.4298,615.2

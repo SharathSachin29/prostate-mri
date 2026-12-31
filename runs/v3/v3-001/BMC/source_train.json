@@ -1,0 +1,440 @@
+[
+  {
+    "patient_id": "BIDMC_Case00",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case00.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case00_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case02",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case02.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case02_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case03",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case03.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case03_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case04",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case04.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case04_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case05",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case05.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case05_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case07",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case07.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case07_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case09",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case09.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case09_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case10",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case10.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case10_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case11",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case11.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case11_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "BIDMC_Case12",
+    "site": "BIDMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case12.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BIDMC/Case12_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case38",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case38.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case38_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case39",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case39.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case39_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case40",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case40.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case40_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case41",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case41.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case41_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case42",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case42.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case42_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case44",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case44.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case44_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case46",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case46.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case46_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case47",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case47.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case47_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case48",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case48.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case48_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "HK_Case49",
+    "site": "HK",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case49.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/HK/Case49_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case00",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case00.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case00_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case01",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case01.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case01_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case02",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case02.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case02_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case04",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case04.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case04_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case05",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case05.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case05_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case06",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case06.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case06_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case07",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case07.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case07_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case08",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case08.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case08_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case11",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case11.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case11_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case12",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case12.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case12_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case13",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case13.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case13_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case14",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case14.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case14_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case15",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case15.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case15_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case16",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case16.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case16_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case17",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case17.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case17_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "I2CVB_Case18",
+    "site": "I2CVB",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case18.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/I2CVB/Case18_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case00",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case00.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case00_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case01",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case01.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case01_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case02",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case02.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case02_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case03",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case03.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case03_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case04",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case04.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case04_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case06",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case06.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case06_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case07",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case07.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case07_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case08",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case08.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case08_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case09",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case09.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case09_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case10",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case10.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case10_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case11",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case11.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case11_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case12",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case12.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case12_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case13",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case13.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case13_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case14",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case14.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case14_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case15",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case15.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case15_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case16",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case16.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case16_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case17",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case17.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case17_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case19",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case19.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case19_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case20",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case20.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case20_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case21",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case21.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case21_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case23",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case23.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case23_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case24",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case24.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case24_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case26",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case26.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case26_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case27",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case27.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case27_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case28",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case28.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case28_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "RUNMC_Case29",
+    "site": "RUNMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/RUNMC/Case29.nii.gz",
+    "label_path": "/home/sharath_sachin_s/projects/MedSAM-TTA/research_data/processed/prostate_corrected/RUNMC/Case29_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case01",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case01.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case01_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case26",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case26.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case26_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case27",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case27.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case27_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case28",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case28.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case28_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case30",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case30.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case30_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case31",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case31.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case31_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case33",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case33.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case33_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case34",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case34.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case34_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case35",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case35.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case35_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case36",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case36.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case36_segmentation.nii.gz"
+  },
+  {
+    "patient_id": "UCL_Case37",
+    "site": "UCL",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case37.nii.gz",
+    "label_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/UCL/Case37_segmentation.nii.gz"
+  }
+]

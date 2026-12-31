@@ -1,0 +1,20 @@
+{
+  "site": "RUNMC",
+  "origin_status": {
+    "site": "RUNMC",
+    "status": "completed",
+    "completed_at_utc": "2026-12-23T11:33:56.918711+00:00",
+    "total_sec": 1231.69
+  },
+  "artifact_sha256": {
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_RUNMC/fold_status.json": "c519800c49402c8fa4f7e309f2a9f35ab788eb87de39287416297810f5a3e3d7",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_RUNMC/fold_summary.json": "85bc267f2c5b2d7b693ad64036b5bcac8f7fb285d9c100b1f65848c2e9de6ba5",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_RUNMC/per_patient_3d_b0_b8.csv": "169a9cae466f94a65880b75eb2916c6726091a3b5d1a2262dafa61244ffe5cc0",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_RUNMC/per_slice_decisions.csv": "3fd408f192b244e6a60a38c77a67487f3c04eb9455a3ef6ac0116b72604d667b",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/configs/calibration_v2_RUNMC.json": "04644a3766220e981c944734a8e8d015f7918be8b75e9be9504745073fa22cfe",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/box_locator_RUNMC.pth": "7a0ad8842d8373e15c95df3d96a09fe2c808ba0c072fad66937806c314058230",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_RUNMC/adapter_best.pth": "1bf883fdf2099d805da90ce8ed4ed96dd12e688ae81005585eb21a5a0342160e",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_RUNMC/training_done.json": "48336bbfac51691e7d6f7d81f13caa381d1b57a0606fd5f60a06876d626f1215"
+  },
+  "sealed_at_utc": "2026-12-23T13:09:30.929457+00:00"
+}

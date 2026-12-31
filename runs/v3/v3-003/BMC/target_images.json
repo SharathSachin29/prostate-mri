@@ -1,0 +1,152 @@
+[
+  {
+    "patient_id": "BMC_Case00",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case00.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case01",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case01.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case02",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case02.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case03",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case03.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case04",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case04.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case05",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case05.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case06",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case06.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case07",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case07.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case08",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case08.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case09",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case09.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case10",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case10.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case11",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case11.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case12",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case12.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case13",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case13.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case14",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case14.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case15",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case15.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case16",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case16.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case17",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case17.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case18",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case18.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case19",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case19.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case20",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case20.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case21",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case21.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case22",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case22.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case23",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case23.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case24",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case24.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case25",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case25.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case26",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case26.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case27",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case27.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case28",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case28.nii.gz"
+  },
+  {
+    "patient_id": "BMC_Case29",
+    "site": "BMC",
+    "image_path": "/home/sharath_sachin_s/SAFE-MedSAM/data/raw/prostate/BMC/Case29.nii.gz"
+  }
+]

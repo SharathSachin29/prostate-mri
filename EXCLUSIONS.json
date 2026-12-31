@@ -1,0 +1,46 @@
+{
+  "note": "Summary of excluded categories and reasons for GitHub redistribution.",
+  "excluded_categories": [
+    {
+      "category": "Model checkpoints (*.pth, *.pt, *.safetensors)",
+      "reason": "Large binary weights excluded; SHA-256 recorded in CHECKPOINT_MANIFEST.md"
+    },
+    {
+      "category": "Raw & processed medical datasets (*.nii, *.nii.gz, *.mhd, *.dcm)",
+      "reason": "Restricted clinical/benchmark imaging data; download from official sources"
+    },
+    {
+      "category": "Cached ViT-B embeddings (*.pt, *.npz, *.npy)",
+      "reason": "Large derived tensors reproducible from medsam_vit_b.pth"
+    },
+    {
+      "category": "3D predicted NIfTI masks (runs/**/predictions/)",
+      "reason": "Large volume outputs reproducible via inference scripts"
+    },
+    {
+      "category": "Patient-level split CSVs (data/splits/*.csv)",
+      "reason": "Excluded per .gitignore conservative privacy policy"
+    },
+    {
+      "category": "Individual SAML patient MRI overlays (Desktop results/**/overlays/*.png)",
+      "reason": "Excluded pending redistribution review; aggregate plots & CC-BY Prostate158 visual comparison included"
+    },
+    {
+      "category": "External blind test raw NIfTI (runs/external_blind_test/raw/)",
+      "reason": "Raw medical volume excluded; provenance SHA-256 & Zenodo DOI recorded"
+    },
+    {
+      "category": "Secrets & local paths (.env, local_paths.json, *.key, *.pem)",
+      "reason": "Security hygiene"
+    },
+    {
+      "category": "Virtual environments, caches, builds, backups, logs",
+      "reason": "Reproducible/transient artifacts"
+    },
+    {
+      "category": "Cardiac MRI projects (SAFE-MedSAM-MnMs, Sunnybrook, etc.)",
+      "reason": "Unrelated projects strictly out of scope"
+    }
+  ],
+  "manifest_excluded_sample_count": 6
+}

@@ -1,0 +1,30 @@
+{
+  "selected_mode": "predicted_oof",
+  "criterion": "0.50*clean+0.50*shifted",
+  "reports": {
+    "oracle_perturbed": {
+      "patient_dice_clean": 0.8438291239740507,
+      "patient_dice_shifted": 0.815388635581867,
+      "foreground_slice_dice_clean": 0.7982163294276431,
+      "robust_selection_score": 0.8296088797779588
+    },
+    "noisy": {
+      "patient_dice_clean": 0.8655005470803556,
+      "patient_dice_shifted": 0.8576525690653365,
+      "foreground_slice_dice_clean": 0.8199856890501604,
+      "robust_selection_score": 0.861576558072846
+    },
+    "predicted_oof": {
+      "patient_dice_clean": 0.8690659856461427,
+      "patient_dice_shifted": 0.8602664820704484,
+      "foreground_slice_dice_clean": 0.8165618346863844,
+      "robust_selection_score": 0.8646662338582956
+    },
+    "mix_robust": {
+      "patient_dice_clean": 0.8661503930443252,
+      "patient_dice_shifted": 0.8551533329482323,
+      "foreground_slice_dice_clean": 0.8164210833771454,
+      "robust_selection_score": 0.8606518629962787
+    }
+  }
+}

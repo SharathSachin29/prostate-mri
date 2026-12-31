@@ -1,0 +1,225 @@
+{
+  "calibration_version": "safe_medsam_v2.0",
+  "held_out_target_site": "BIDMC",
+  "target_excluded_verified": true,
+  "selected_b8_candidate": "B8_drift_cov90",
+  "harm_threshold": 0.005,
+  "tta_config": {
+    "num_steps": 3,
+    "lr": 0.0005,
+    "weight_decay": 0.0,
+    "lambda_entropy": 1.0,
+    "lambda_consistency": 1.0,
+    "num_box_perturbations": 2,
+    "max_shift_frac": 0.05,
+    "max_scale_frac": 0.05,
+    "max_grad_norm": 1.0,
+    "episodic": true,
+    "seed": 42
+  },
+  "B5_legacy_thresholds": {
+    "min_fg_ratio": 0.0001,
+    "max_fg_ratio": 0.85,
+    "max_relative_fg_change": 0.08031620441214768,
+    "min_pre_post_dice": 0.9501669623496944,
+    "max_prompt_consistency_l2": 0.0004682739265263081,
+    "max_adapter_drift": 0.304715607835686,
+    "min_post_entropy": 0.0,
+    "max_post_entropy": 0.0020121692446991805
+  },
+  "B5_legacy_meta": {
+    "n_slices": 60,
+    "prompt_mode": "perturbed",
+    "quantile": 0.9
+  },
+  "source_predicted": {
+    "coverage": {
+      "version": "safe_medsam_v2.0",
+      "method": "B8_drift_cov90",
+      "held_out_target_site": "BIDMC",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 226,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BMC": 56,
+        "HK": 25,
+        "I2CVB": 65,
+        "RUNMC": 58,
+        "UCL": 22
+      },
+      "site_patient_counts": {
+        "BMC": 4,
+        "HK": 2,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BMC_Case10": 13,
+        "BMC_Case14": 11,
+        "BMC_Case19": 13,
+        "BMC_Case26": 19,
+        "HK_Case43": 14,
+        "HK_Case49": 11,
+        "I2CVB_Case06": 24,
+        "I2CVB_Case14": 18,
+        "I2CVB_Case17": 23,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case15": 13,
+        "RUNMC_Case20": 16,
+        "RUNMC_Case28": 16,
+        "UCL_Case36": 12,
+        "UCL_Case37": 10
+      }
+    },
+    "B6_thresholds": {
+      "min_fg_ratio": 0.0001,
+      "max_fg_ratio": 0.85,
+      "max_relative_fg_change": 0.11100819096460872,
+      "min_pre_post_dice": 0.9309082496135206,
+      "max_prompt_consistency_l2": 0.0003436286286495993,
+      "max_adapter_drift": 0.3020764018163687,
+      "min_post_entropy": 0.0,
+      "max_post_entropy": 0.00143267419334149
+    },
+    "B6_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B6",
+      "held_out_target_site": "BIDMC",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 226,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BMC": 56,
+        "HK": 25,
+        "I2CVB": 65,
+        "RUNMC": 58,
+        "UCL": 22
+      },
+      "site_patient_counts": {
+        "BMC": 4,
+        "HK": 2,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BMC_Case10": 13,
+        "BMC_Case14": 11,
+        "BMC_Case19": 13,
+        "BMC_Case26": 19,
+        "HK_Case43": 14,
+        "HK_Case49": 11,
+        "I2CVB_Case06": 24,
+        "I2CVB_Case14": 18,
+        "I2CVB_Case17": 23,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case15": 13,
+        "RUNMC_Case20": 16,
+        "RUNMC_Case28": 16,
+        "UCL_Case36": 12,
+        "UCL_Case37": 10
+      },
+      "quantile": 0.9,
+      "thresholds": {
+        "min_fg_ratio": 0.0001,
+        "max_fg_ratio": 0.85,
+        "max_relative_fg_change": 0.11100819096460872,
+        "min_pre_post_dice": 0.9309082496135206,
+        "max_prompt_consistency_l2": 0.0003436286286495993,
+        "max_adapter_drift": 0.3020764018163687,
+        "min_post_entropy": 0.0,
+        "max_post_entropy": 0.00143267419334149
+      }
+    },
+    "B7_thresholds": {
+      "min_baseline_fg_for_collapse_guard": 0.0001,
+      "collapse_min_ratio_of_pre": 0.15,
+      "max_expansion_mult_of_pre": 3.0,
+      "max_fg_ratio": 0.85,
+      "max_adapter_drift": 0.463856
+    },
+    "B7_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B7",
+      "held_out_target_site": "BIDMC",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 226,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BMC": 56,
+        "HK": 25,
+        "I2CVB": 65,
+        "RUNMC": 58,
+        "UCL": 22
+      },
+      "site_patient_counts": {
+        "BMC": 4,
+        "HK": 2,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BMC_Case10": 13,
+        "BMC_Case14": 11,
+        "BMC_Case19": 13,
+        "BMC_Case26": 19,
+        "HK_Case43": 14,
+        "HK_Case49": 11,
+        "I2CVB_Case06": 24,
+        "I2CVB_Case14": 18,
+        "I2CVB_Case17": 23,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case15": 13,
+        "RUNMC_Case20": 16,
+        "RUNMC_Case28": 16,
+        "UCL_Case36": 12,
+        "UCL_Case37": 10
+      },
+      "drift_quantile": 0.99,
+      "drift_margin": 1.5,
+      "thresholds": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.463856
+      }
+    },
+    "B8_config": {
+      "feature_names": [
+        "adapter_l2_drift"
+      ],
+      "means": [
+        0.2942661840793906
+      ],
+      "stds": [
+        0.006155437152355061
+      ],
+      "weights": [
+        1.0
+      ],
+      "intercept": 0.0,
+      "risk_threshold": 1.2688323418248058,
+      "model_type": "single_feature",
+      "catastrophe": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.463856
+      },
+      "calibration_version": "safe_medsam_v2.0"
+    }
+  }
+}

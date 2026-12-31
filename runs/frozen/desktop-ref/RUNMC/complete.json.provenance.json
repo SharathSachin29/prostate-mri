@@ -1,0 +1,11 @@
+{
+  "identity": {
+    "schema": 3,
+    "kind": "frozen_B0_B8_external_reference",
+    "held_out": "RUNMC",
+    "origin": "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM",
+    "note": "Completed externally by PID 792 in Desktop/SAFE-MedSAM; unmodified read-only reference receipt."
+  },
+  "artifact_sha256": "738cb619160529f8fa6bdd865d8ce460722ac7c31e14ec260bec4f65075ab5a4",
+  "created_at": "2026-12-23T13:09:30.967940+00:00"
+}

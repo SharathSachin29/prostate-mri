@@ -1,0 +1,20 @@
+{
+  "site": "UCL",
+  "origin_status": {
+    "site": "UCL",
+    "status": "completed",
+    "completed_at_utc": "2026-12-23T13:08:30.177455+00:00",
+    "total_sec": 1294.61
+  },
+  "artifact_sha256": {
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_UCL/fold_status.json": "361a34fe7f38fb1a8a383c6a29ae8900cadf9364307bb7370ae6a181a9da145f",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_UCL/fold_summary.json": "0d66540086d760950bc6b76fd9573c16e92ef042ec8fea349faadb8c1f54735b",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_UCL/per_patient_3d_b0_b8.csv": "890d80a0b9a5ca081f3e172a24b36ad82caee4f45426c0e2bdde516e3cfc5fa3",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_UCL/per_slice_decisions.csv": "019ed822e9711c09a462692fca6bce3cc6ad7f479a6fda8efac6b9606058362f",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/configs/calibration_v2_UCL.json": "39e1d9134ac1bb6e1a24927bef3133fc14b1fe2b88bade9259ae43df82ba6663",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/box_locator_UCL.pth": "0d6de857f75a12696d12155f2fc055a6dbdb595e8f3d30d176faeed373188c63",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_UCL/adapter_best.pth": "8719dabe7a779354aa8f3af5b6f39e59015efe93aaea5341f2fd8c6450a1370e",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_UCL/training_done.json": "ad2805a77dcff96425f85176d6362d9fbde9b1a8c9d509268922c94874e3bf1f"
+  },
+  "sealed_at_utc": "2026-12-23T13:09:31.162718+00:00"
+}

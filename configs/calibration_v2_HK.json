@@ -1,0 +1,401 @@
+{
+  "calibration_version": "safe_medsam_v2.0",
+  "held_out_target_site": "HK",
+  "target_excluded_verified": true,
+  "selection_protocol": "Source-only 5-site Leave-One-Source-Site-Out (LOSO) internal CV",
+  "harm_threshold": 0.005,
+  "tta_config": {
+    "num_steps": 3,
+    "lr": 0.0005,
+    "weight_decay": 0.0,
+    "lambda_entropy": 1.0,
+    "lambda_consistency": 1.0,
+    "num_box_perturbations": 2,
+    "max_shift_frac": 0.05,
+    "max_scale_frac": 0.05,
+    "max_grad_norm": 1.0,
+    "episodic": true,
+    "seed": 42
+  },
+  "selected_b8_candidate": "B8_drift_cov90",
+  "source_predicted": {
+    "coverage": {
+      "version": "safe_medsam_v2.0",
+      "method": "B8_V2",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 259,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 42,
+        "BMC": 46,
+        "I2CVB": 83,
+        "RUNMC": 58,
+        "UCL": 30
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 26,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 13,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 30,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 16,
+        "UCL_Case29": 16,
+        "UCL_Case31": 14
+      }
+    },
+    "B6_thresholds": {
+      "min_fg_ratio": 0.0001,
+      "max_fg_ratio": 0.85,
+      "max_relative_fg_change": 0.1248478230746004,
+      "min_pre_post_dice": 0.9277424261283229,
+      "max_prompt_consistency_l2": 0.0005979061193321474,
+      "max_adapter_drift": 0.3082189072746735,
+      "min_post_entropy": 0.0,
+      "max_post_entropy": 0.0020206214774072108
+    },
+    "B6_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B6",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 259,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 42,
+        "BMC": 46,
+        "I2CVB": 83,
+        "RUNMC": 58,
+        "UCL": 30
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 26,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 13,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 30,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 16,
+        "UCL_Case29": 16,
+        "UCL_Case31": 14
+      },
+      "quantile": 0.9,
+      "thresholds": {
+        "min_fg_ratio": 0.0001,
+        "max_fg_ratio": 0.85,
+        "max_relative_fg_change": 0.1248478230746004,
+        "min_pre_post_dice": 0.9277424261283229,
+        "max_prompt_consistency_l2": 0.0005979061193321474,
+        "max_adapter_drift": 0.3082189072746735,
+        "min_post_entropy": 0.0,
+        "max_post_entropy": 0.0020206214774072108
+      }
+    },
+    "B7_thresholds": {
+      "min_baseline_fg_for_collapse_guard": 0.0001,
+      "collapse_min_ratio_of_pre": 0.15,
+      "max_expansion_mult_of_pre": 3.0,
+      "max_fg_ratio": 0.85,
+      "max_adapter_drift": 0.475598
+    },
+    "B7_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B7",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "source_predicted",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 259,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 42,
+        "BMC": 46,
+        "I2CVB": 83,
+        "RUNMC": 58,
+        "UCL": 30
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 26,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 13,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 30,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 13,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 16,
+        "UCL_Case29": 16,
+        "UCL_Case31": 14
+      },
+      "drift_quantile": 0.99,
+      "drift_margin": 1.5,
+      "thresholds": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.475598
+      }
+    },
+    "B8_config": {
+      "feature_names": [
+        "adapter_l2_drift"
+      ],
+      "means": [
+        0.29886645209415214
+      ],
+      "stds": [
+        0.0069480325243996945
+      ],
+      "weights": [
+        1.0
+      ],
+      "intercept": 0.0,
+      "risk_threshold": 1.346058059987195,
+      "model_type": "single_feature",
+      "catastrophe": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.475598
+      },
+      "calibration_version": "safe_medsam_v2.0"
+    }
+  },
+  "perturbed_oracle": {
+    "coverage": {
+      "version": "safe_medsam_v2.0",
+      "method": "B8_V2",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "perturbed",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 270,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 45,
+        "BMC": 48,
+        "I2CVB": 84,
+        "RUNMC": 60,
+        "UCL": 33
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 29,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 15,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 31,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 14,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 17,
+        "UCL_Case29": 16,
+        "UCL_Case31": 17
+      }
+    },
+    "B6_thresholds": {
+      "min_fg_ratio": 0.0001,
+      "max_fg_ratio": 0.85,
+      "max_relative_fg_change": 0.13755330143462463,
+      "min_pre_post_dice": 0.920215383226606,
+      "max_prompt_consistency_l2": 0.0004854673603314905,
+      "max_adapter_drift": 0.30750934189489415,
+      "min_post_entropy": 0.0,
+      "max_post_entropy": 0.0017276341870222389
+    },
+    "B6_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B6",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "perturbed",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 270,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 45,
+        "BMC": 48,
+        "I2CVB": 84,
+        "RUNMC": 60,
+        "UCL": 33
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 29,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 15,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 31,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 14,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 17,
+        "UCL_Case29": 16,
+        "UCL_Case31": 17
+      },
+      "quantile": 0.9,
+      "thresholds": {
+        "min_fg_ratio": 0.0001,
+        "max_fg_ratio": 0.85,
+        "max_relative_fg_change": 0.13755330143462463,
+        "min_pre_post_dice": 0.920215383226606,
+        "max_prompt_consistency_l2": 0.0004854673603314905,
+        "max_adapter_drift": 0.30750934189489415,
+        "min_post_entropy": 0.0,
+        "max_post_entropy": 0.0017276341870222389
+      }
+    },
+    "B7_thresholds": {
+      "min_baseline_fg_for_collapse_guard": 0.0001,
+      "collapse_min_ratio_of_pre": 0.15,
+      "max_expansion_mult_of_pre": 3.0,
+      "max_fg_ratio": 0.85,
+      "max_adapter_drift": 0.471712
+    },
+    "B7_meta": {
+      "version": "safe_medsam_v2.0",
+      "method": "B7",
+      "held_out_target_site": "HK",
+      "target_excluded_verified": true,
+      "prompt_mode": "perturbed",
+      "weighting": "patient_and_site_balanced",
+      "n_slices": 270,
+      "n_patients": 15,
+      "n_sites": 5,
+      "site_slice_counts": {
+        "BIDMC": 45,
+        "BMC": 48,
+        "I2CVB": 84,
+        "RUNMC": 60,
+        "UCL": 33
+      },
+      "site_patient_counts": {
+        "BIDMC": 2,
+        "BMC": 4,
+        "I2CVB": 3,
+        "RUNMC": 4,
+        "UCL": 2
+      },
+      "patient_slice_counts": {
+        "BIDMC_Case06": 29,
+        "BIDMC_Case08": 16,
+        "BMC_Case03": 15,
+        "BMC_Case09": 10,
+        "BMC_Case10": 13,
+        "BMC_Case15": 10,
+        "I2CVB_Case00": 31,
+        "I2CVB_Case03": 21,
+        "I2CVB_Case09": 32,
+        "RUNMC_Case00": 14,
+        "RUNMC_Case06": 9,
+        "RUNMC_Case16": 20,
+        "RUNMC_Case18": 17,
+        "UCL_Case29": 16,
+        "UCL_Case31": 17
+      },
+      "drift_quantile": 0.99,
+      "drift_margin": 1.5,
+      "thresholds": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.471712
+      }
+    },
+    "B8_config": {
+      "feature_names": [
+        "adapter_l2_drift"
+      ],
+      "means": [
+        0.29715155885427985
+      ],
+      "stds": [
+        0.007953675122159835
+      ],
+      "weights": [
+        1.0
+      ],
+      "intercept": 0.0,
+      "risk_threshold": 1.3022637814004203,
+      "model_type": "single_feature",
+      "catastrophe": {
+        "min_baseline_fg_for_collapse_guard": 0.0001,
+        "collapse_min_ratio_of_pre": 0.15,
+        "max_expansion_mult_of_pre": 3.0,
+        "max_fg_ratio": 0.85,
+        "max_adapter_drift": 0.471712
+      },
+      "calibration_version": "safe_medsam_v2.0"
+    }
+  }
+}

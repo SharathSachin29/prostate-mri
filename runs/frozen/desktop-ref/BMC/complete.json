@@ -1,0 +1,20 @@
+{
+  "site": "BMC",
+  "origin_status": {
+    "site": "BMC",
+    "status": "completed",
+    "completed_at_utc": "2026-12-23T07:31:42.745747+00:00",
+    "total_sec": 4370.85
+  },
+  "artifact_sha256": {
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_BMC/fold_status.json": "2bd83ed8c345e19821ba89c92174e7da5343ab84a2b58cdc8a40a092d7c81d81",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_BMC/fold_summary.json": "58fc311fe224e4e66ca278e13baf3dbaa5eddb867f108a440e70bfbf5bc23845",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_BMC/per_patient_3d_b0_b8.csv": "b1d8c52ec630df34d5c5dbf8197345d39d186f3e6a343aa567097114634cc8f4",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/results/outer_folds/fold_BMC/per_slice_decisions.csv": "edfbcaad85a51295511772511d0b7f5315a6b56b8f262ee41cb6a00e095844a1",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/configs/calibration_v2_BMC.json": "d311947abc832ed43517f61b127171a770acce5bb4b8745d21b3e1fd9c09f34b",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/box_locator_BMC.pth": "34ca9fc1e16c8d48cec48a03308ec9147e8e2cce091aa5cfd23656f38c595efb",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_BMC/adapter_best.pth": "4d5d05436aa756d5888052fd17868781efc3fa1fedecb0e739266c6c63f1ac49",
+    "/mnt/c/Users/SHARATH SACHIN S/Desktop/SAFE-MedSAM/checkpoints/prostate_BMC/training_done.json": "fcac76d5f11799ad4f68cd2e883b491345226823fad41dd26e5a47614741d3f6"
+  },
+  "sealed_at_utc": "2026-12-23T13:09:30.327796+00:00"
+}

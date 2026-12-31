@@ -1,0 +1,14 @@
+# Data leakage verification
+**Status: implemented structural separation; end-to-end GPU verification pending.**
+
+| Stage | Allowed reads | Output |
+|---|---|---|
+| prepare | Existing volume manifests; source images/labels for hashes; target images for hashes; target label path strings only | Source manifests, exact image-only target manifest, separate evaluation-label manifest, identities |
+| train | Fold source train/val only; foundation | Fold-local locators, adapters and source-based selection |
+| calibrate | Source val annotations and source candidate predictions only | Frozen TTA grid selection, risk scaler/logistic/calibration, source feature diagnostics |
+| infer/deploy | Whitelisted target image manifest, images, sealed source model/configs, baseline completion markers (no metric values) | Sealed masks and decisions |
+| evaluate | Sealed prediction artifacts and evaluation labels | Offline metrics; no updating weights, no target-driven selection |
+
+src/v3/integrity.py rejects held-out hospital in source, duplicate patient IDs or same resolved image paths across split roles, unknown sites and unexpected target fields. Target manifest contains patient_id, site, image_path only. ImageVolume and embedding functions consume only image paths. Artifact hashes bind images and config. infer() never reads evaluation_labels.json or calls label_volume; label loading is explicitly evaluation-only for the target. Source labels are hashed and accessed during source stages. The legacy frozen runner still carries label-path metadata in its CSV, but target manifest generation no longer reads target label voxels; actual frozen metrics still follow original inference loop and do not use labels for TTA. Older prepare_prostate_data.py and oracle utilities remain historical and are not V3 inference entrypoints.
+
+**Observed tests:** split valid/duplicate ID/duplicate path/site exclusion, target whitelist with a nonexistent label path, source calibration exclusion, static infer no evaluation label read. These passed on this host. These are not proof of complete live GPU isolation. tests/test_v3_local_ml.py includes synthetic end-to-end inference using stub model/caches and no target label file, plus orientation/rollback checks; run in WSL. For a real leakage proof, after training and preparation, make evaluation labels inaccessible to the inference process without deleting or moving original data (e.g. separate read-only sandbox with image-only target directory and no label mount). Confirm infer completes before restoring evaluation access. A successful local GPU run is still pending. Source training of one LOSO fold can include other folds' targets; do not call all folds externally unseen. Patient/path disjointness does not prove global patient identity across anonymized institutions or detect all copied-image variants.
